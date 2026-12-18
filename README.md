@@ -1,0 +1,103 @@
+# PairCover
+
+PairCover learns overlapping gene modules from gene expression data. It fits at most two module memberships per gene and evaluates transfer to other cohorts separately from agreement after refitting.
+
+[Study protocols](replication/README.md) · [Method](METHOD.md) · [Source](paircover/) · [Test data](example/) · [License](LICENSE)
+
+![PairCover transfer and pair reconstruction by tumour type](replication/figures/transfer_and_recovery.png)
+
+The figure reports PairCover minus each comparator for six paired studies. Positive values are violet and negative values are jade. A transfer gain does not imply stronger reconstruction after refitting. See the [secondary membership controls](replication/figures/second_labels.png) and the [results by endpoint](replication/results/).
+
+## Reproduce the 0.3.0 analyses
+
+The Python source is in paircover/. The example/ directory contains small test inputs. For the Python environment, install the dependencies in replication/requirements.txt from the root directory. Installation of the wheel and a command-line demonstration are described below. R and WGCNA are needed to repeat the full analyses.
+
+## Check the supplied results
+
+~~~sh
+python3 -m pip install -r replication/requirements.txt
+bash replication/run.sh offline
+bash replication/run.sh figures
+python3 manuscript_analysis/tables.py
+~~~
+
+The offline suite checks the implementation, fixed result tables, saved estimates and comparisons. The figures command regenerates Figures 1 and 2 as PDF, SVG and PNG in replication/figures using the saved scores in replication/results. The tables script reads the frozen exports under manuscript_analysis/data and writes the LaTeX table rows. The offline checks do not refit all models.
+
+## Check the coverage analysis
+
+For the 18 combinations of tissue and gene coverage in Table 4, use the six primary TCGA files listed in manuscript_analysis/Supplementary_Table_S1.csv. Store the original compressed files as THCA.gz, PRAD.gz, OV.gz, SKCM.gz, STAD.gz and KIRC.gz. The script checks their SHA-256 digests, rebuilds the mapped panels and compares recalculated quantities with data/common.csv.
+
+~~~sh
+python3 manuscript_analysis/recheck.py /path/to/TCGA
+~~~
+
+## GEO to TCGA replication
+
+Start with [the cross-platform protocol and run guide](replication/README.md). The original experiment appears below. For the complete set of tests and structural checks, run `bash replication/run.sh offline` from this directory. Use `bash replication/run.sh all` for the GEO to TCGA experiments and follow-up. This latter command uses the frozen historical calibration tables and source memberships included in this archive.
+
+## Command-line interface
+
+Learn an overlapping cover from a source expression study and separate reference studies. A small linear model is calibrated on earlier source–target pairs. It scores gene pairs before the discrete search. This is research software for gene panels.
+
+## Run a small example
+
+From the unzipped directory, use a fresh virtual environment. Python 3.11.15 was used for the study. NumPy, pandas, SciPy and Matplotlib versions are in requirements.txt. The bundled pure Python wheel contains the precomputed deployment coefficients.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -m pip install --no-deps packages/paircover-0.3.0-py3-none-any.whl
+python3 code/demo.py demo
+paircover-learn --expression demo/source.csv --reference demo/one.csv --reference demo/two.csv --out fitted
+paircover score --membership fitted/membership.csv --target demo/target.csv
+bash code/replay.sh offline
+```
+
+The demonstration uses simulated data and only two references. The directory named by --out must be new. Each CSV uses a unique gene identifier in the first column, one sample per remaining column and a header. Supply normalized expression with comparable gene IDs, finite values and nonconstant genes. Avoid sample or cohort overlap. Use at least eight samples per study and at least 300 common genes. Set --genes 1000 for the larger model. Repeat --reference once per reference study. At least two are required. The research run uses ten.
+
+The fit returns membership.csv (zero, one or two memberships), audit.json (trace, preprocessing checks, input digests and coefficients) and pairs.csv.gz (learned direction and a separate locally adjusted ranking). A weak source spectrum or an uninformative source seed can prevent fitting. The score command maps the supplied target to the frozen panel and evaluates correlation with absolute Pearson on all mapped unordered pairs. Constant predictions have undefined correlation. The CLI deployment weights use all historical tasks. Reproduce the study with the scripts below, which omit the matching historical tissue before evaluating each direction.
+
+## Reproduce the experiment
+
+1. To verify an untouched archive on macOS, run `shasum -a 256 -c SHA256SUMS`. Linux users can run `sha256sum -c SHA256SUMS`. The offline command above runs the unit tests and checks the included outputs. No raw data or R installation is needed for that check.
+2. Use a separate copy for full replay. The script regenerates coefficients, result tables and figures in place. Use R 4.5.3 with WGCNA 1.74 and its dependencies on the Rscript path. Bash and curl are required. Run `bash code/replay.sh all`. The default input cache is .work/inputs. Change the scratch location with `WORK=/absolute/path/to/scratch bash code/replay.sh all`. Use PY to select a Python executable. Keep network access for uncached files and reserve a few GB of disk space.
+3. Input URLs, lengths and SHA-256 digests are in code/resources.json, code/history.json and code/downloads.json. Supply exact snapshots in the input cache if a provider changes a live file. GPL13667.head.gz contains the first 28,000,000 bytes of the family SOFT file, including the full platform table. A partial gzip outside the table is expected. The download script terminates on digest mismatch. Public data terms continue to apply. The only supplied historical module inputs are the fixed masks and panel identities in code/historical_candidates.npz for contrast ablations. Raw expression and source protein databases are omitted.
+4. To check new output against raw targets, use `PYTHONPATH=.:code python3 code/check.py .work` with the correct cache root. Full replay checks fitted masks against each target and validates source hashes. The offline check verifies the original freeze and expects byte-identical historical moments and coefficients. After a rebuild, use the full check because numerical libraries, timing and binary formats may vary.
+5. To rebuild the wheel, install setuptools and wheel and run `bash code/wheel.sh`. Use a clean working directory for rebuilds. To redraw the plots only, run `PYTHONPATH=.:code python3 code/figures.py`.
+
+## Read the exploratory GEO results
+
+| File under results | Contents |
+|---|---|
+| cohorts.csv, arrays.csv | GEO series, selected arrays and analysis units after within-study aggregation |
+| development.csv, selection.csv, weights.csv | Leave-one-historical-tissue-out development, projection penalty check and actual fitted weights |
+| memberships.csv.gz, scores.csv, traces.csv | Every gene assignment, mapped panel score and local search diagnostics |
+| contrasts.csv, summary.csv, intervals.csv | Pairwise gaps, equal-tissue means and conditional target resampling intervals |
+| attribution.csv | Difference after masking to shared coverage, residual and common-only rescore |
+| molecular.csv, precision.csv, ranked.csv | Fixed-budget hu.MAP counts, precision and continuous ranking audits |
+| huri.csv, secondary.csv | Exploratory HuRI retrieval and target top-5% edge F1 sensitivity |
+| filter_draws.csv.gz, filter_effects.csv | Exploratory refits crossing 300-gene selection with method, scored over the mapped 1,000-gene panel |
+| simulation.csv | Sixty synthetic replicates under aligned or conflicting reference structures |
+
+In this GEO-only experiment the primary comparison is specified in code/design.json. The cross-platform experiment uses replication/protocol.json. The historical protocol code/old_pairs.json describes an earlier experiment used here for development. The additive projection penalty is zero for Learn. Mean uses half the weight on the source and half on ten equally weighted reference studies, with an absolute similarity power of 1.5 and the source start. MeanMulti uses that fixed direction and the same search as Learn. Transfer uses a lower-tail objective. Hard limits memberships to one. Initial retains the chosen initial assignment. Seed retains the source-only initializer. Two restricts regression to two features. OneStart uses only the source start. See [technical notes in Chinese](METHOD.md).
+
+best3 and bestAll are per-tissue maxima on the evaluation outcome. They are deliberately strong retrospective comparisons. No deployment procedure can select them using unknown outcomes. WGCNA grey genes remain unassigned. At 300 genes the gastric unsigned consensus has no assigned modules. Its score is missing and the expanded summary takes the maximum of the 14 defined configurations for this tissue. The complete flag records the failure. At 1,000 genes the kidney Learn run reached its sweep limit. The primary statistic measures expression transfer. It cannot establish biological function or clinical utility.
+
+The actual transfer estimates are in summary.csv. Only comparisons to Mean and best3 at 300 are primary. The gate column applies the same descriptive rule to each comparator for convenience. It is unrelated to statistical significance. A thousand bootstrap samples condition on the fitted models and resample target columns within each tissue. The addenda code/addendum.json and code/filter_design.json were written after the primary results. Protein evidence is never a fit input.
+
+## Data credit
+
+Use the GEO accessions in the manifests and cite their source studies. The protein checks use [hu.MAP 3.0](https://doi.org/10.1038/s44320-025-00121-5), CORUM, Complex Portal, BioPlex, HGNC and [HuRI](https://doi.org/10.1038/s41586-020-2188-x). The published HuRI file was retrieved from [CCSB](https://interactome-atlas.org/download) on 2026-12-18. Credit the Center for Cancer Systems Biology at Dana-Farber Cancer Institute, NHGRI of NIH, the Ellison Foundation in Boston and the Dana-Farber Cancer Institute Strategic Initiative. The downloaded HuRI file has 52,548 rows. Its pinned content is used in preference to the rounded or differing catalog count. Analyses use annotated pairs only as known positives. Missing interactions may be untested.
+
+Use `PYTHONPATH=.:code python3 code/compare.py results /path/to/replay/results` to compare a second result set, including gene memberships and fitted weights. The comparison omits elapsed seconds. A numerical tolerance is used for floating point columns. Investigate any change in cluster labels or data releases before drawing conclusions.
+
+
+## Contributors and license
+
+- **Mingyu Sun** — Methodology, Software, Formal analysis, Validation, Visualization.
+- **Weixiong Zhang** — Conceptualization, Supervision, Writing – review & editing.
+
+OpenAI Codex assisted with implementation, analysis scripts, test execution, figure rendering and documentation. The statistical figures are drawn from the saved numerical results using Matplotlib.
+
+The project software is available under the [MIT License](LICENSE). External datasets and third-party software retain their respective terms. Raw study expression matrices are not distributed here. See the [expression data manifest](manuscript_analysis/Supplementary_Table_S1.csv) for accessions and checksums.

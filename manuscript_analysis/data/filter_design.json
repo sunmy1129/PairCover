@@ -1,0 +1,7 @@
+{
+ "date":"2026-12-18",
+ "role":"Exploratory addition after main results. No tuning.",
+ "universe":"Source top 1000, target mapping applied at evaluation only. All methods scored on all mapped pairs of this larger panel. A pair with an unselected gene is scored as not co-assigned.",
+ "design":"Cross the existing top 300 by source variance and 20 uniform 300-subsets within that 1000, using seed 372501 plus tissue index, with frozen 300-gene Learn and the single fixed signed WGCNA power 12. Fit each random panel again. No oracle. Use identical draws for both methods.",
+ "report":"Per-method selection effect top minus mean random. Per-panel method effect Learn minus signed. Their difference is the interaction. Preserve missingness. Contrast specific to these 1000 genes, reference access differs across algorithms."
+}

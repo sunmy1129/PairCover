@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use PairCover in your research."
+title: "PairCover: learning overlapping gene modules across expression cohorts"
+type: software
+version: "0.3.0"
+authors:
+  - family-names: Sun
+    given-names: Mingyu
+    affiliation: The Hong Kong Polytechnic University
+  - family-names: Zhang
+    given-names: Weixiong
+    affiliation: The Hong Kong Polytechnic University
+repository-code: "https://github.com/sunmy1129/PairCover"
+license: MIT
+keywords:
+  - gene co-expression
+  - overlapping gene modules
+  - cross-cohort transfer
+  - reproducibility
+abstract: >-
+  PairCover learns overlapping gene modules from a source expression study and reference
+  studies. The software includes synthetic examples, tests, and workflows to evaluate
+  frozen transfer and reconstruction after independent refitting.

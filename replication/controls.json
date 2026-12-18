@@ -1,0 +1,8 @@
+{
+ "role":"Implementation choices before inspecting TCGA outcomes, supplemental to protocol.json",
+ "hard_start":"From the same frozen Hard mask, continue row updates under cap one and two for 20 sweeps each, fixed learned scoring matrix, identical module count, no restart. Report Release minus Continue. Model diagnostic only.",
+ "rewiring":"Burn in for 50 attempted swaps per dual gene and save 199 states separated by five attempted swaps per dual gene. Self-loops included in time. No uniformity or independence assumption.",
+ "rank":"Symmetric NMF uses 300 damped multiplicative iterations, three seeds. Positive part of precomputed affinity with diagonal zero. Normalized Leiden RB and SymNMF allow all nonempty modules. kME uses absolute source correlations with each signed WGCNA module first PC and at most two memberships.",
+ "bootstrap":"500 paired resamples of target participant columns for 300 genes, Bessel-free Pearson with zero for a resampled constant. Tissue mean intervals from the six parallel draws. For WGCNA maximum recompute optimum per draw.",
+ "sensitivity":"SKCM 01 and 06 separately when at least 20. Optional ranking diagnostics and profiling are descriptive. No replacement of the specified comparisons."
+}

@@ -1,0 +1,6 @@
+{
+  "scope":"Exploratory, 2026-12-18. Written after inspecting transfer and hu.MAP results. No change to fitted models or original design.",
+  "interactions":"Published HuRI only. Restrict the frozen 1000-gene panels to unambiguous approved HGNC/Ensembl IDs incident to a non-self HuRI edge. Remove previous reference edges and all hu.MAP classes 1–3 pairs from candidates and hits. Include the unfiltered universe for sensitivity. This conditions on being observed and cannot distinguish unknowns from negatives.",
+  "quantity":"Binary co-membership only. Average precision with ties at whole thresholds, divided by the fraction of annotated pairs. AP = recall * precision + (1-recall) * prevalence for two bins. Constant scores have lift one. Summarize by equal tissue means with the 3-setting WGCNA maximum recomputed per tissue, also compare Mean. No biological significance claim.",
+  "other":"Audit top 5% target-edge F1, using every unordered pair and a per-tissue comparator selected by F1. Decompose gains under both standard and expanded WGCNA sweeps. No tuning."
+}

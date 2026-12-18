@@ -1,0 +1,14 @@
+{
+  "title": "PairCover: learning overlapping gene modules across expression cohorts",
+  "version": "0.3.0",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Sun, Mingyu", "affiliation": "The Hong Kong Polytechnic University"},
+    {"name": "Zhang, Weixiong", "affiliation": "The Hong Kong Polytechnic University"}
+  ],
+  "description": "<p>PairCover estimates overlapping gene modules from gene expression data. This version contains the Python implementation, trained coefficients, synthetic test inputs, Python and R analysis scripts, and saved results. The reproduction guide covers GEO-to-TCGA transfer, separate reconstruction, and post hoc gene-coverage checks.</p><p>Public source data are identified in the accompanying manifest. Raw expression matrices are obtained from the original repositories.</p>",
+  "keywords": ["gene co-expression", "overlapping gene modules", "cross-cohort transfer", "reproducibility"],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng"
+}

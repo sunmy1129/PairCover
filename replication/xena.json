@@ -1,0 +1,32 @@
+{
+  "THCA": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.THCA.sampleMap/HiSeqV2.gz",
+    "size": 30011840,
+    "sha256": "efa193d6126dbc322c70e88d78109d6ece8246b57071279d297138d0df61fd6e"
+  },
+  "PRAD": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.PRAD.sampleMap/HiSeqV2.gz",
+    "size": 29340044,
+    "sha256": "7f3664528c229722241b7fb1366ec48e226a5297afb89247777edd44d421861e"
+  },
+  "OV": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.OV.sampleMap/HiSeqV2.gz",
+    "size": 16904473,
+    "sha256": "7653452024abd5b134ef61356c3b742c176aa07ee78532f2bd51d880c3d8b787"
+  },
+  "SKCM": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.SKCM.sampleMap/HiSeqV2.gz",
+    "size": 25196992,
+    "sha256": "a91c9743ada24a54bd737aed0bfb452cb91b135c27c8c8b1d5fabe1a18f09e13"
+  },
+  "STAD": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.STAD.sampleMap/HiSeqV2.gz",
+    "size": 24621812,
+    "sha256": "62ed62b7e1c8e51247a863a2bdfd03852619c07e9439ba24a9443ed03bd59914"
+  },
+  "KIRC": {
+    "url": "https://tcga.xenahubs.net/download/TCGA.KIRC.sampleMap/HiSeqV2.gz",
+    "size": 32349770,
+    "sha256": "17717853fc21d4f0e40239827a01e73486a61ab47def732b29999f0667a3b6da"
+  }
+}

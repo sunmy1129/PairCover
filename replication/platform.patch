@@ -1,0 +1,12 @@
+--- replication/additional.py.before_platform_fix
++++ replication/additional.py	2026-12-18 12:18:59
+@@ -16,6 +16,9 @@
+     m = manifest()
+     refs, hashes = bank(raw)
+     gp = {"GPL570": platform(raw / "GPL570.annot.gz")}
++    for pl, name in [("GPL13667", "GPL13667.head.gz"), ("GPL96", "GPL96.annot.gz")]:
++        get(raw / name, m[name])
++        gp[pl] = platform(raw / name)
+     seen = set()
+     patients = set()
+     for k in json.loads((BASE / "xena.json").read_text()):
