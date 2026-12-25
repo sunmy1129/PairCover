@@ -1,0 +1,4 @@
+project,source,source_n,platform,transform,target,target_n,target_scale,source_genes,common_genes,ignored_excel_rows,prior_gsm_matches,prior_source_profile_matches
+GEO_LUAD,GSE75037,83,GPL6884,supplied,GSE40419,87,log2p1,16805,15202,0,0,0
+GEO_HCC,GSE101685,24,GPL570,supplied,GSE77314,50,log2p1,20423,14790,9,0,0
+GEO_SCLC,GSE43346,23,GPL570,log2p1,GSE60052,79,supplied_log,20423,16810,0,0,0

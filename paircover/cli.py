@@ -30,7 +30,7 @@ def read(p, membership=False):
         if not x.isin([0, 1]).all().all():
             raise ValueError("Use binary memberships")
         return x.astype(bool)
-    if min(x.shape) < 8 or (x.var(axis=1) <= 0).any():
+    if min(x.shape) < 8 or (np.ptp(x.to_numpy(), axis=1) == 0).any():
         raise ValueError("Require at least 8 genes, 8 samples and no constant genes")
     return x.sort_index().sort_index(axis=1)
 

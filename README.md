@@ -1,5 +1,15 @@
 # PairCover
 
+## Learning when cross-cohort transfer can displace a useful gene pair · 0.4.0rc3
+
+[Predict, audit and reproduce](risk/README.md) · [Pre-evaluation record](risk/EXTERNAL.md) · [Project results](risk/results/study.csv) · [Calibration](risk/results/audit.csv)
+
+The new `paircover-risk` command starts with matched ridge and estimates the chance that each proposed change will lose or gain a hit. In PCPG, which prompted the design, retrieval rose from 70.45 with full adaptation to 80.20 with selective replacement. Taking the same number of proposals in order gave 79.35. Ridge retrieved 81.90.
+
+Across three additional GEO comparisons, the frozen selector averaged 62.733 hits per 100 nominations, compared with 61.983 for ridge, 62.517 for the equal-count control and 64.867 for the unprotected blend. The model underestimated harmful changes. These three studies do not establish general superiority. Earlier prediction commands and evaluation records remain available.
+
+![Differences in retrieval relative to ridge and predicted versus observed harmful replacements in ten retrospective projects and three additional GEO comparisons.](risk/results/risk.png)
+
 ## Reliability-aware gene-pair ranking under cross-cohort distribution shift
 
 [Independent cohort evaluation](confirmation/README.md) · [Frozen plan](confirmation/PLAN.md) · [Project results](confirmation/results/projects.csv) · [Paired tests](confirmation/results/contrasts.csv)
