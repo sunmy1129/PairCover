@@ -1,0 +1,6 @@
+{
+  "model": "no_bank",
+  "ridge_fraction": 0.5,
+  "amount": 1.0,
+  "constant": 0.7129523809523809
+}

@@ -1,0 +1,14 @@
+[
+ ["new","ACC","GSE10927",33],
+ ["new","CESC","GSE7803",21],
+ ["new","ESCA","GSE45670",28],
+ ["new","HNSC","GSE6791",42],
+ ["new","UCEC","GSE17025",91],
+ ["new","GBM","GSE50161",34],
+ ["replay","BLCA","GSE31684",93],
+ ["replay","BRCA","GSE7390",198],
+ ["replay","DLBC","GSE10846",414],
+ ["replay","LAML","GSE6891",537],
+ ["replay","LUAD","GSE68465",443],
+ ["replay","LUSC","GSE73403",69]
+]
