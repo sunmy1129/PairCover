@@ -1,0 +1,12 @@
+[
+ ["CHOL", "GSE26566", "GPL6104", 104, "Cholangiocarcinoma"],
+ ["KIRP", "GSE2748", "GPL570", 34, "Papillary renal cell carcinoma"],
+ ["LGG", "GSE61374", "GPL570", 137, "Grade II or III glioma"],
+ ["MESO", "GSE51024", "GPL570", 55, "Malignant pleural mesothelioma"],
+ ["PCPG", "GSE19422", "GPL6480", 84, "Pheochromocytoma or paraganglioma"],
+ ["READ", "GSE35452", "GPL570", 46, "Rectal cancer"],
+ ["SARC", "GSE21122", "GPL96", 149, "Soft-tissue sarcoma"],
+ ["TGCT", "GSE3218", "GPL96", 95, "Male germ cell tumour"],
+ ["THYM", "GSE29695", "GPL8432", 36, "Thymic epithelial tumour"],
+ ["UVM", "GSE22138", "GPL570", 63, "Uveal melanoma"]
+]
