@@ -1,7 +1,7 @@
 """Six previously archived TCGA targets used for an exploratory extension."""
 
 import importlib.util, subprocess, sys
-from shared import WORK, HERE, REPO, json, np, pd, save, refs
+from shared import WORK, HERE, REPO, json, pd, save, refs
 from cohorts import (
     DATA,
     PROCESSED,

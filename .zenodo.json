@@ -1,6 +1,6 @@
 {
   "title": "PairCover: reliability-aware gene-pair ranking and overlapping gene modules",
-  "version": "0.4.0rc1",
+  "version": "0.4.0rc2",
   "upload_type": "software",
   "creators": [
     {
@@ -12,7 +12,7 @@
       "affiliation": "The Hong Kong Polytechnic University"
     }
   ],
-  "description": "<p>This research candidate adds reliability-aware pair ranking, matched controls, checksummed public GEO inputs and a benchmark for reference label mismatch. The previous module workflows are included for comparison.</p><p>PairCover estimates overlapping gene modules from gene expression data. This version contains the Python implementation, trained coefficients, synthetic test inputs, Python and R analysis scripts, and saved results. The reproduction guide covers GEO-to-TCGA transfer, separate reconstruction, and post hoc gene-coverage checks.</p><p>Public source data are identified in the accompanying manifest. Raw expression matrices are obtained from the original repositories.</p>",
+  "description": "<p>This research candidate adds gradient-boosted pair ranking, matched controls, checksummed GEO and TCGA inputs, cross-platform shortfall estimates and matched feature refits. The previous module workflows are included for comparison.</p><p>PairCover estimates overlapping gene modules from gene expression data. This version contains the Python implementation, trained coefficients, synthetic test inputs, Python and R analysis scripts, and saved results. The reproduction guide covers GEO-to-TCGA transfer, separate reconstruction, and post hoc gene-coverage checks.</p><p>Public source data are identified in the accompanying manifest. Raw expression matrices are obtained from the original repositories.</p>",
   "keywords": [
     "gene co-expression",
     "overlapping gene modules",

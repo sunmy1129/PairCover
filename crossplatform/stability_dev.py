@@ -1,4 +1,4 @@
-from shared import CACHE, DEV, refs, np, pd, OUT, save
+from shared import CACHE, DEV, refs, np, pd, save
 from paircover.stability import split_reliability
 from concurrent.futures import ProcessPoolExecutor
 

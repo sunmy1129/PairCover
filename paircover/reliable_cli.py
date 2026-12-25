@@ -9,10 +9,7 @@ from .cli import read, sha
 from .reliable import rank
 
 
-def run(source, refs, dest, cap=50):
-    dest = Path(dest)
-    if dest.exists():
-        raise FileExistsError("Choose a new output directory")
+def align(source, refs):
     frames = [read(p) for p in [source, *refs]]
     genes = frames[0].index
     for frame in frames[1:]:
@@ -36,6 +33,14 @@ def run(source, refs, dest, cap=50):
             if key in seen:
                 raise ValueError("Duplicate expression column")
             seen.add(key)
+    return genes, matrices
+
+
+def run(source, refs, dest, cap=50):
+    dest = Path(dest)
+    if dest.exists():
+        raise FileExistsError("Choose a new output directory")
+    genes, matrices = align(source, refs)
     p = rank(matrices[0], matrices[1:])
     hits = p.select(cap=cap)
     local = p.scores["local"]

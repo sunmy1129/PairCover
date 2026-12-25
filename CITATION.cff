@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software if you use PairCover in your research."
 title: "PairCover: reliability-aware gene-pair ranking and overlapping gene modules"
 type: software
-version: "0.4.0rc1"
+version: "0.4.0rc2"
 authors:
   - family-names: Sun
     given-names: Mingyu
@@ -20,7 +20,8 @@ keywords:
   - negative transfer
   - gene-pair ranking
 abstract: >-
-  PairCover ranks gene pairs with an optional limit on shortlist replacements.
+  PairCover ranks gene pairs by combining a tail classifier with a matched ridge
+  model and adjusting the weight on a local score using reference agreement.
   It also learns overlapping gene modules from a source expression study and reference
   studies. The software includes synthetic examples, tests, and workflows to evaluate
   frozen transfer and reconstruction after independent refitting.

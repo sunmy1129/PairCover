@@ -30,3 +30,15 @@ def mix(guarded, ridge, fixed, reliability):
         raise ValueError("Expected a weight in [0,1]")
     consensus = unit(unit(ridge) + unit(fixed))
     return reliability * unit(guarded) + (1 - reliability) * consensus
+
+
+def adaptive(source, references, scores):
+    """Score the exploratory alternative. The primary model remains unchanged."""
+    from .predict import stack
+    from .consensus import normalize
+
+    rel = split_reliability(source)
+    q = stack(source, references)
+    v = normalize(np.minimum(abs(q), 1.0) ** 1.5)[:, *np.triu_indices(300, 1)]
+    fixed = v[0] + v[1:].mean(0)
+    return mix(scores["protected"], scores["ridge"], fixed, rel), rel

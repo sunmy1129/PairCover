@@ -1,5 +1,13 @@
 # PairCover
 
+## Cross-platform gene-pair ranking · 0.4.0rc2
+
+[Install, predict and reproduce](crossplatform/README.md) · [Analysis plan](crossplatform/PROTOCOL.md) · [Project-level results](crossplatform/results/extra_projects.csv) · [Component refits](crossplatform/results/component_effects.csv)
+
+The new `paircover-tail` command ranks 100 pairs using tail classification, matched ridge and source-dependent shrinkage. Across six primary microarray-to-RNA-seq comparisons the protected score retrieved 91.308 hits versus 89.333 for ridge. It fell behind ridge in the six retrospective comparisons. Only one primary project contributed to the observed fall in mean shortfall against a local predictor. The eight reliability terms helped local ranking more consistently than transfer. An exploratory split-half score is available separately.
+
+![Per-project retrieval, avoided shortfall, and the change in local retrieval after adding reliability features](crossplatform/results/effects.png)
+
 ## Reliability-aware pair ranking · 0.4.0rc1
 
 Rank 100 candidate gene pairs from a small expression panel and limit replacements of the local shortlist when a reference bank may be unreliable. [Installation, algorithm, calibrated weights, and benchmark](benchmark/README.md). The guard reduced losses under simulated misalignment at a cost in clean-data retrieval. The two final comparisons do not establish superiority over matched ridge or fixed averaging.

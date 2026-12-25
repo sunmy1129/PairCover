@@ -151,7 +151,7 @@ def protected(score, local, z, f, amount):
 
 
 def rank(source, references, model=None):
-    """Return three relative scores on the full 300-gene upper triangle and gate diagnostics."""
+    """Return four relative scores on the full 300-gene upper triangle and gate diagnostics."""
     source = np.asarray(source, dtype=float)
     if source.shape != (300, 20) or len(references) != 10:
         raise ValueError(
