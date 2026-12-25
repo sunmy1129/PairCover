@@ -1,5 +1,13 @@
 # PairCover
 
+## Reliability-aware pair ranking · 0.4.0rc1
+
+Rank 100 candidate gene pairs from a small expression panel and limit replacements of the local shortlist when a reference bank may be unreliable. [Installation, algorithm, calibrated weights, and benchmark](benchmark/README.md). The guard reduced losses under simulated misalignment at a cost in clean-data retrieval. The two final comparisons do not establish superiority over matched ridge or fixed averaging.
+
+![Held-out recovery and shortfall under shared reference gene relabelling](benchmark/results/risk.png)
+
+## Overlapping modules · 0.3.0
+
 PairCover learns overlapping gene modules from gene expression data. It fits at most two module memberships per gene and evaluates transfer to other cohorts separately from agreement after refitting.
 
 [Study protocols](replication/README.md) · [Method](METHOD.md) · [Source](paircover/) · [Test data](example/) · [License](LICENSE)

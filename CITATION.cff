@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this software if you use PairCover in your research."
-title: "PairCover: learning overlapping gene modules across expression cohorts"
+title: "PairCover: reliability-aware gene-pair ranking and overlapping gene modules"
 type: software
-version: "0.3.0"
+version: "0.4.0rc1"
 authors:
   - family-names: Sun
     given-names: Mingyu
@@ -17,7 +17,10 @@ keywords:
   - overlapping gene modules
   - cross-cohort transfer
   - reproducibility
+  - negative transfer
+  - gene-pair ranking
 abstract: >-
-  PairCover learns overlapping gene modules from a source expression study and reference
+  PairCover ranks gene pairs with an optional limit on shortlist replacements.
+  It also learns overlapping gene modules from a source expression study and reference
   studies. The software includes synthetic examples, tests, and workflows to evaluate
   frozen transfer and reconstruction after independent refitting.
