@@ -1,0 +1,9 @@
+# Additional stability analysis
+
+A follow-up after examining the twelve cross-platform results. The original six new projects and six retrospective replication projects retain all original labels and results. The pilot signal of heavy shrinkage in leukemia motivated a second guard that first checks the quality of the fallback source. This is exploratory.
+
+Use six pre-existing microarray to RNA-seq comparisons listed in extension.json. All six projects appeared in earlier module studies. The current ranking procedure has not been scored on them when this rule was recorded. For gastric and kidney cancer use the alternative, non-training array cohorts GSE15459 and GSE46699. Verify the earlier sample criteria and fingerprints. Keep primary TCGA profiles in this analysis. For SKCM this omits metastases, a shift from the earlier module analysis.
+
+For each fixed 300-gene panel, split the 20 source samples into two halves 12 times with seed 62617. In both directions measure the proportion of one half's 100 strongest absolute correlations among the other half's strongest 5%. Subtract the chance fraction, divide by one minus that fraction and clip to [0,1]. Use this quantity as the weight on the frozen protected score. The fallback is the normalized sum of normalized matched ridge and fixed scores. No parameter is trained on the additional projects.
+
+The comparison to a constant weight equal to the mean estimated on 14 development comparisons isolates the added value of the stability scalar. Also compare H100 against matched ridge, fixed averaging, the frozen method, its unprotected version and the base feature control. Use identical outcome definitions and draws as the main analysis, extending project indices through 17. Keep the three groups separate. The first two are post hoc. Report signed project differences even when negative. No post hoc result supersedes the primary analysis.
