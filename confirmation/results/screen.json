@@ -1,0 +1,19 @@
+{
+  "prior_counts": {
+    "gsm": 7944,
+    "expressions": 7942,
+    "persons": 7768,
+    "projects": 21,
+    "series": 67
+  },
+  "new_counts": {
+    "gsm": 803,
+    "expressions": 803,
+    "persons": 1811
+  },
+  "common": {
+    "gsm": 0,
+    "expressions": 0,
+    "persons": 0
+  }
+}

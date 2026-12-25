@@ -1,0 +1,118 @@
+{
+  "CHOL.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/CHOL/20160128/gdac.broadinstitute.org_CHOL.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 3780040,
+    "sha256": "50202c1b21e48f153b4431477a4c933f938b8a8bfe60e817b90007bcc2523b2c"
+  },
+  "GSE26566.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE26nnn/GSE26566/matrix/GSE26566_series_matrix.txt.gz",
+    "size": 15563021,
+    "sha256": "d22f09b39fce82c002961b499c7045765158ee1c9a6f60274d17dc0c563d02b1"
+  },
+  "KIRP.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/KIRP/20160128/gdac.broadinstitute.org_KIRP.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 26106631,
+    "sha256": "7cc7fca222dbad58a8bdef5f5ac9b74065b1cad94b6555d4274a5621f5ac95f1"
+  },
+  "GSE2748.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2748/matrix/GSE2748_series_matrix.txt.gz",
+    "size": 10362744,
+    "sha256": "12b79e08bb6e0a5c542d87640fbccc08cccf2d9dd506df27f21b8918f7ecbb99"
+  },
+  "LGG.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/LGG/20160128/gdac.broadinstitute.org_LGG.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 43233396,
+    "sha256": "66783fcfee82c9ca4182c2a6dbb8123269aa10f7f20b275d5849aa9ac59e40c5"
+  },
+  "GSE61374.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61374/matrix/GSE61374_series_matrix.txt.gz",
+    "size": 39396371,
+    "sha256": "6ec7594025d57509381fd7df0c4540af34f9088f2def1d2abc77f65f222b65c2"
+  },
+  "MESO.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/MESO/20160128/gdac.broadinstitute.org_MESO.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 7223395,
+    "sha256": "e5fa65255675b7e38c84bde150213cd9662753540ce613df0432c576717b3264"
+  },
+  "GSE51024.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51024/matrix/GSE51024_series_matrix.txt.gz",
+    "size": 28698627,
+    "sha256": "3a2bf04b323666c9d34c020cd3402668651694ecf290c0820f11e2e2918fdbf9"
+  },
+  "PCPG.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/PCPG/20160128/gdac.broadinstitute.org_PCPG.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 15165096,
+    "sha256": "7af5cf9ce5df4d4f3a1e0170ac043fe40106d9b5c3c1a81c3df8f5063f26338b"
+  },
+  "GSE19422.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19422/matrix/GSE19422_series_matrix.txt.gz",
+    "size": 8114043,
+    "sha256": "74f48fddd7960c6148e98a7b733e7d903911393709743075976b1fd0810b17bd"
+  },
+  "READ.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/READ/20160128/gdac.broadinstitute.org_READ.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 8643906,
+    "sha256": "bd2b95c99d5a636b14222b31c42364fe033218ecc9a37da6d9f2d9ca84b23487"
+  },
+  "GSE35452.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35452/matrix/GSE35452_series_matrix.txt.gz",
+    "size": 12203593,
+    "sha256": "e371fb6dcc3fa144678615a0570eacd5aff7896da221dbe2165b79f020b36b07"
+  },
+  "SARC.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/SARC/20160128/gdac.broadinstitute.org_SARC.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 21459777,
+    "sha256": "f1345d70f67bc470fb1222c9e0e7577c7fd185291deda238813b20a4e63c9c20"
+  },
+  "GSE21122.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE21nnn/GSE21122/matrix/GSE21122_series_matrix.txt.gz",
+    "size": 27786254,
+    "sha256": "13ea19da8ed8412a51c8788116fc9384e7af55fc6701bb648e20cacc06274e7b"
+  },
+  "TGCT.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/TGCT/20160128/gdac.broadinstitute.org_TGCT.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 13293958,
+    "sha256": "6959bc5bd0c5d9de342b6e71481c5f1ce95828cbeef55bc8fe4821ca48186f06"
+  },
+  "GSE3218-GPL96.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE3nnn/GSE3218/matrix/GSE3218-GPL96_series_matrix.txt.gz",
+    "size": 13043834,
+    "sha256": "b4c20be350a36ab4b293d51b675da15be7adfdd59acf13b8512cf0cb775933ff"
+  },
+  "THYM.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/THYM/20160128/gdac.broadinstitute.org_THYM.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 10081259,
+    "sha256": "ac7329bef416ab168588be60f9423903496180b1b6ec1245f030593c80c1eb52"
+  },
+  "GSE29695.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29695/matrix/GSE29695_series_matrix.txt.gz",
+    "size": 2572898,
+    "sha256": "ac48d6da484a62a8fb1ca8a41b8cf570d69f0fb53e1dff89229608096f3c0110"
+  },
+  "UVM.tar.gz": {
+    "url": "https://gdac.broadinstitute.org/runs/stddata__2016_01_28/data/UVM/20160128/gdac.broadinstitute.org_UVM.Merge_rnaseqv2__illuminahiseq_rnaseqv2__unc_edu__Level_3__RSEM_genes_normalized__data.Level_3.2016012800.0.0.tar.gz",
+    "size": 6311998,
+    "sha256": "b50fdadb00d5c4095ffbe55ad4192cfca892c947cd657d032be128ba074a9975"
+  },
+  "GSE22138.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE22nnn/GSE22138/matrix/GSE22138_series_matrix.txt.gz",
+    "size": 18730751,
+    "sha256": "7e244f2282b772ca2fc166ffb7746128e824949fc70965436010a38ce28ca16a"
+  },
+  "GPL6480.annot.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6480/annot/GPL6480.annot.gz",
+    "size": 7380104,
+    "sha256": "aacec81b2d95f183f0827b43e769388a92917811b81920c13ecc8fe148c5a3ab"
+  },
+  "GPL6104.annot.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6104/annot/GPL6104.annot.gz",
+    "size": 4584978,
+    "sha256": "82ae57d6d9ec26ce2bcff01ccd1db498bb8055ee01471829dec0a5ab5666d518"
+  },
+  "GPL8432.soft.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL8nnn/GPL8432/soft/GPL8432_family.soft.gz",
+    "prefix": true,
+    "size": 11396840,
+    "sha256": "5e6b031f95daac3058782a89c633ff22c7bbeaf653d43da5d001a8b2c7268cb8"
+  }
+}

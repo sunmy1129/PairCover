@@ -22,7 +22,11 @@ def audit():
     for k, out in compute(v, r).items():
         ref = pd.read_csv(OUT / (k + ".csv"))
         pd.testing.assert_frame_equal(
-            out, ref, check_dtype=False, atol=1e-10, rtol=1e-10
+            out.rename_axis(None, axis=1),
+            ref,
+            check_dtype=False,
+            atol=1e-10,
+            rtol=1e-10,
         )
     wide = v[v.draw < 20].pivot(
         index=["project", "draw"], columns="method", values="hits"
