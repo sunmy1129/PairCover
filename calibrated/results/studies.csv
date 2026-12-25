@@ -1,0 +1,9 @@
+project,source,source_n,source_type,target,target_n,target_type,src_transform,src_genes,tgt_transform,tgt_genes
+Prostate,GSE70769,94,GPL10558,GSE54460,100,RNA,supplied,17266,log2p1,16060
+Melanoma,GSE22153,57,GPL6102,GSE78220,26,RNA,asinh_log2,16218,log2p1,15770
+Lung,GSE43458,80,GPL6244,GSE81089,108,RNA,supplied,16833,log2p1,15189
+Psoriasis,GSE14905,33,GPL570,GSE54456,72,RNA,supplied,20423,log2p1,15763
+Kidney,GSE16449,52,GPL6480,GSE40435,101,GPL10558,supplied,15963,supplied,15156
+Bladder,GSE13507,165,GPL6102,GSE48075,142,GPL6947,supplied,16585,supplied,16245
+Ovary,GSE32063,40,GPL6480,GSE40595,32,GPL570,supplied,17743,supplied,17743
+Colon,GSE74602,30,GPL6104,GSE44076,98,GPL13667,supplied,15690,supplied,14443
