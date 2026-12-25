@@ -1,0 +1,23 @@
+task,accession,platform,arrays,retained,genes,transform,prior_id_matches,prior_exact_matches,within_exact_matches
+breast,GSE3744,GPL570,47,40,20837,as supplied,0,0,0
+breast,GSE11121,GPL96,200,200,12498,log2(1+x),0,0,0
+colon,GSE35896,GPL570,62,62,20837,as supplied,0,0,0
+colon,GSE12945,GPL96,62,62,12498,as supplied,0,0,0
+gbm,GSE43378,GPL570,50,32,20837,as supplied,0,0,0
+gbm,GSE51062,GPL570,52,52,20837,log2(1+x),0,0,0
+myeloma,GSE6477,GPL96,162,75,12498,log2(1+x),0,0,0
+myeloma,GSE13591,GPL96,158,133,12498,as supplied,0,0,0
+dlbcl,GSE12195,GPL570,136,73,17356,as supplied,0,0,0
+dlbcl,GSE4475,GPL96,221,166,12498,as supplied,0,0,0
+gastric,GSE57303,GPL570,70,70,20837,as supplied,0,0,0
+gastric,GSE62254,GPL570,300,300,20837,as supplied,0,0,0
+liver,GSE9843,GPL570,91,91,20837,as supplied,0,0,0
+liver,GSE102079,GPL570,257,152,20837,as supplied,0,0,0
+medulloblastoma,GSE10327,GPL570,62,62,20837,log2(1+x),0,0,0
+medulloblastoma,GSE37418,GPL570,76,76,20837,as supplied,0,0,0
+osteosarcoma,GSE14827,GPL570,27,27,20837,log2(1+x),0,0,0
+osteosarcoma,GSE16091,GPL96,34,34,12498,as supplied,0,0,0
+gastric2,GSE22377,GPL570,43,43,20837,as supplied,0,0,0
+gastric2,GSE34942,GPL570,56,56,20837,as supplied,0,0,0
+colorectal,GSE26906,GPL570,90,90,20006,as supplied,0,0,0
+colorectal,GSE27854,GPL570,115,115,20837,as supplied,0,0,0

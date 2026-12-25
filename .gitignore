@@ -13,3 +13,4 @@ demo/
 fitted/
 .env
 .env.*
+benchmark/work/
