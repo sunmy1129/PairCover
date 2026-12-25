@@ -1,5 +1,13 @@
 # PairCover
 
+## Recalibrating the risk of changing a gene-pair shortlist · 0.4.0rc4
+
+[Installation, prediction and complete reproduction](calibrated/README.md) · [Locked plan](https://github.com/sunmy1129/PairCover/blob/4033efc/calibrated/PLAN.md) · [External studies](calibrated/results/studies.csv) · [Primary test](calibrated/results/primary.csv)
+
+The new command `paircover-calibrated` recalibrates replacement risks using 13 historical projects. Across eight additional pairs of GEO studies, the mean Brier score was 0.11684 before and 0.11066 after recalibration (two-sided P = 0.1797). Calibrating on all proposals gave 0.11057. With the revised decisions, mean shortfall against ridge fell from 0.331 to 0.250 hits per 100 nominations. Mean retrieval fell from 82.094 to 82.050. These results do not establish superiority. Previous commands remain available.
+
+![Original and revised risk estimates, differences in Brier score and mean shortfall across four RNA-seq and four array targets](calibrated/results/calibration.png)
+
 ## Learning when cross-cohort transfer can displace a useful gene pair · 0.4.0rc3
 
 [Predict, audit and reproduce](risk/README.md) · [Pre-evaluation record](risk/EXTERNAL.md) · [Project results](risk/results/study.csv) · [Calibration](risk/results/audit.csv)
