@@ -3,7 +3,7 @@
 import os, sys, json, csv, gzip, subprocess, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from train import HERE, ROOT, OUT, np, pd
+from fit_calibration import HERE, ROOT, OUT, np, pd
 
 sys.path.insert(0, str(ROOT / "risk"))
 import external as prev

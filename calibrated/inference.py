@@ -2,7 +2,7 @@
 
 from itertools import product
 from scipy.stats import t
-from train import ROOT, OUT, pd, np
+from fit_calibration import ROOT, OUT, pd, np
 from paircover.calibration import load
 import sys
 

@@ -1,7 +1,7 @@
 """Held-out evaluation of a frozen selection-conditional calibrator."""
 
 from concurrent.futures import ProcessPoolExecutor
-from train import OUT, pd, np
+from fit_calibration import OUT, pd, np
 from datasets import TASKS, WORK, cohorts, refs, prev
 from paircover import risk, calibration
 
