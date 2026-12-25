@@ -57,6 +57,41 @@ def audit():
         "rotation rows and all derived exports.",
     )
 
+    if (OUT / "posthoc_draws.csv").is_file():
+        check_followup(v)
+
+
+def check_followup(v):
+    """Keep the seen-data diagnostic distinct and check its four shared baselines."""
+    from inference import tabulate
+
+    w = pd.read_csv(OUT / "posthoc_dev.csv")
+    assert w.c.between(0, 1).all() and not w.duplicated(["task", "draw"]).any()
+    assert len(w) == 280 and w.task.nunique() == 14
+    assert set(w.draw) == set(range(20))
+    f = pd.read_csv(OUT / "posthoc_draws.csv")
+    key = ["project", "draw", "method"]
+    assert not f.duplicated(key).any() and len(f) == 7000
+    assert set(f.project) == {p[0] for p in PROJECTS} and set(f.draw) == set(range(100))
+    shared = {"adaptive", "unprotected", "ridge", "local"}
+    assert set(f.method) == shared | {"half", "agreement", "matched_constant"}
+    assert f.c.between(0, 1).all() and (f.groupby(key[:2]).c.nunique() == 1).all()
+    assert f.hits.between(0, 100).all()
+
+    def baseline(df):
+        return df.loc[df.method.isin(shared)].set_index(key).hits.sort_index()
+
+    pd.testing.assert_series_equal(baseline(f), baseline(v))
+    for size in (20, 100):
+        for tag, df in zip(["projects", "summary"], tabulate(f[f.draw < size])):
+            expected = pd.read_csv(OUT / f"posthoc_{tag}_{size}.csv")
+            pd.testing.assert_frame_equal(
+                df.reset_index(), expected, check_dtype=False, rtol=1e-10, atol=1e-10
+            )
+    print(
+        "Verified the separate follow-up on 280 development and 1000 evaluation panels."
+    )
+
 
 def raw_replay(row):
     """Independent rolling panel creation and public predictions on two draws per project."""

@@ -6,6 +6,29 @@ from evaluate_new import h100
 
 
 class Confirm(unittest.TestCase):
+    def test_agreement(self):
+        from agreement import alignment_factor, mix_scores, unit
+
+        x = np.arange(44850.0)
+        y = np.sin(x)
+        self.assertEqual(alignment_factor(x, x), 1.0)
+        self.assertEqual(alignment_factor(x, -x), 0.0)
+        np.testing.assert_allclose(mix_scores(x, y, 0.0), unit(y))
+        np.testing.assert_allclose(mix_scores(x, y, 1.0), unit(x))
+        self.assertAlmostEqual(
+            alignment_factor(x, y), alignment_factor(x * 5 + 4, y * 3 + 1)
+        )
+
+    def test_reject_invalid_inputs(self):
+        from agreement import alignment_factor, mix_scores
+
+        x = np.arange(44850.0)
+        for bad in [x[:-1], np.zeros_like(x), x * np.nan]:
+            with self.assertRaises(ValueError):
+                alignment_factor(x, bad)
+        with self.assertRaises(ValueError):
+            mix_scores(x, x, 1.001)
+
     def test_lock(self):
         verify_lock()
 

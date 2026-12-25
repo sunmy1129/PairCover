@@ -1,5 +1,13 @@
 # PairCover
 
+## Reliability-aware gene-pair ranking under cross-cohort distribution shift
+
+[Independent cohort evaluation](confirmation/README.md) · [Frozen plan](confirmation/PLAN.md) · [Project results](confirmation/results/projects.csv) · [Paired tests](confirmation/results/contrasts.csv)
+
+We locked the rc2 split-half score and two comparisons before evaluating ten additional GEO-to-TCGA projects. Among 100 nominations, the adaptive rule retrieved 85.825 pairs in the target top 5% on average, matched ridge 85.075 and a constant mixture of the same components 86.050. Both Holm-adjusted P values were 1.000. The results do not establish superiority. Adding eight reliability features improved the local score by 2.850 hits and the adaptive score by 0.040 when added only to the transfer component. These are secondary findings. The default estimator and trained weights are unchanged.
+
+![Ten new projects. The mean adaptive difference is plus 0.750 against ridge and minus 0.225 against a constant weight. The largest deficit is in PCPG.](confirmation/results/confirmation.png)
+
 ## Cross-platform gene-pair ranking · 0.4.0rc2
 
 [Install, predict and reproduce](crossplatform/README.md) · [Analysis plan](crossplatform/PROTOCOL.md) · [Project-level results](crossplatform/results/extra_projects.csv) · [Component refits](crossplatform/results/component_effects.csv)
