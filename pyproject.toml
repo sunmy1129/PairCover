@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "paircover"
-version = "0.4.0rc2"
+version = "0.4.0rc3"
 description = "Ranking transferable co-expression pairs and estimating overlapping modules"
 authors = [{name = "Mingyu Sun"}, {name = "Weixiong Zhang"}]
 license = "MIT"
@@ -16,6 +16,7 @@ dependencies = ["numpy>=1.26","scipy>=1.11","pandas>=2.2"]
 [project.scripts]
 paircover = "paircover.cli:main"
 paircover-consensus = "paircover.consensus_cli:main"
+paircover-risk = "paircover.risk_cli:main"
 paircover-tail = "paircover.tail_cli:main"
 paircover-rank = "paircover.reliable_cli:main"
 paircover-learn = "paircover.predict_cli:main"
@@ -24,7 +25,7 @@ paircover-learn = "paircover.predict_cli:main"
 packages = ["paircover"]
 
 [tool.setuptools.package-data]
-paircover = ["weights.json", "reliable.json", "tail.json"]
+paircover = ["weights.json", "reliable.json", "tail.json", "risk.json"]
 
 [project.urls]
 Repository = "https://github.com/sunmy1129/PairCover"
