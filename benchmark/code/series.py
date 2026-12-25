@@ -111,6 +111,10 @@ def load_external(g, expected, maps, seen, hashes):
     gsm = len(seen.intersection(ids))
     cross = len(hashes.intersection(cols))
     within = len(cols) - len(set(cols))
+    if g == "GSE3149":
+        if within != 2:
+            raise ValueError("GSE3149 fingerprint audit changed")
+        chosen &= ~pd.Index(cols).duplicated()
     seen.update(ids)
     hashes.update(cols)
     m = maps[md[0]]

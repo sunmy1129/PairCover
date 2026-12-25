@@ -46,12 +46,13 @@ def prepare(extra=False):
             df, record = load_external(g, k, maps, seen, hashes)
             rows.append(dict(task=task, **record))
             print(task, record, flush=True)
+            if record["within_exact_matches"] != (2 if g == "GSE3149" else 0):
+                raise ValueError(f"Within-series replicate count {g}")
             if any(
                 record[key]
                 for key in (
                     "prior_id_matches",
                     "prior_exact_matches",
-                    "within_exact_matches",
                 )
             ):
                 raise ValueError(f"Duplicate check {g}")

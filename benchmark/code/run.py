@@ -35,6 +35,8 @@ def panels(i, train):
         BANK = [pd.read_pickle(CACHE / f"bank{j}") for j in range(10)]
     task, g, h, ns, nt = (HIST if train else TEST + EXTRA + FINAL)[i]
     src, tgt = (pd.read_pickle(CACHE / a) for a in (g, h))
+    if h == "GSE3149":
+        nt = 151
     if (src.shape[1], tgt.shape[1]) != (ns, nt):
         raise ValueError("Unexpected cohort size")
     genes = src.index.intersection(BANK[0].index).sort_values()
@@ -162,6 +164,8 @@ def evaluate(arg):
         if i < len(TEST)
         else ("additional" if i < len(TEST + EXTRA) else "holdout")
     )
+    if not pilot and (TEST + EXTRA + FINAL)[i][2] == "GSE3149":
+        group = "sensitivity"
     rows = []
     for task, n, d, actual, original, se, keep, y in panels(i, False):
         model = models[str(n)]
