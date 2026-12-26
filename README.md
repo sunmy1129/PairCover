@@ -1,6 +1,6 @@
 # PairCover
 
-## Split retention and admission · 0.4.0rc9
+## Split retention and admission
 
 [Reproduction guide](robustrank/README.md) · [Locked plan](https://github.com/sunmy1129/PairCover/blob/b9c07e0/robustrank/PLAN.md) · [Sample manifest](https://github.com/sunmy1129/PairCover/blob/d2a55c0/robustrank/results/sites.csv) · [Four primary tests](robustrank/results/tests.csv) · [Block effects](robustrank/results/blocks.csv) · [Offline report](robustrank/results/report.html)
 
@@ -12,7 +12,11 @@ Run \`paircover-context robustrank/results/new.npz --panel 0 --out nominations.c
 
 ![Paired differences in hit count and positive deficit across 13 study blocks](robustrank/results/blocks.png)
 
-## Matched admission under fixed retention · 0.4.0rc8
+## Supporting studies
+
+The following sections document the experiments and controls used during development. Their original protocols and study records retain their historical identifiers.
+
+### Matched admission under fixed retention
 
 [Methods and reproduction](increment/README.md) · [First test](increment/results/external_tests.csv) · [Separate follow-up](increment/results/follow_tests.csv) · [List audit](increment/results/slot_means.csv) · [Offline comparison](increment/results/report.html)
 
@@ -20,7 +24,7 @@ In a separate follow-up on 12 GEO pairs, learning the order for incoming pairs i
 
 Use paircover-recruit to isolate the learned admission decision and paircover-admission for the feature augmentation experiment. Both return the paired reference decision. The two studies have separate public protocols and accession manifests.
 
-## Budget-matched transferable gene-pair ranking · 0.4.0rc7
+### Budget-matched transferable gene-pair ranking
 
 [Run and reproduce](budget/README.md) · [Frozen protocol](https://github.com/sunmy1129/PairCover/blob/7b8bb2f/budget/PLAN.md) · [Cohort lock](https://github.com/sunmy1129/PairCover/blob/6233781/budget/results/studies.csv) · [Study differences](budget/results/effects.csv) · [Primary tests](budget/results/tests.csv)
 
@@ -28,7 +32,7 @@ The command paircover-budget gives two selectors exactly the same number of subs
 
 Incoming pairs contributed +0.371 hits while retained pairs contributed −0.079. The released [exploratory decomposition](budget/results/exploratory_means.csv) separates the two decisions without changing the primary analysis. The repository includes training data in compact feature form, exact tests, the independent matrix replay, vector figures and an offline report. See the release-specific guide for commands.
 
-## Ranking candidates by recurrence · 0.4.0rc6
+### Ranking candidates by recurrence
 
 [Run and reproduce](multirank/README.md) · [Locked design](https://github.com/sunmy1129/PairCover/blob/06c4066/multirank/PLAN.md) · [Eligible pairs](https://github.com/sunmy1129/PairCover/blob/2f1e3a5/multirank/results/studies.csv) · [Tests](multirank/results/tests.csv)
 
@@ -38,7 +42,7 @@ A prespecified secondary control matched the number of replacements from ridge. 
 
 ![Study-level forecast accuracy, Brier differences and retrieval for 14 study pairs](multirank/results/ranking.png)
 
-## Joint prediction of gene-pair replacement outcomes · 0.4.0rc5
+### Joint prediction of gene-pair replacement outcomes
 
 [Run the model and reproduce the analysis](conditional/README.md) · [Frozen plan](https://github.com/sunmy1129/PairCover/blob/fa3b4db/conditional/PLAN.md) · [Study pairs](conditional/results/studies.csv) · [Tests](conditional/results/tests.csv) · [Ablations](conditional/results/policy_summary.csv)
 
@@ -48,7 +52,7 @@ Across ten new GEO comparisons, joint and pooled Brier scores were 0.12169 and 0
 
 ![Forecast and observed rates, Brier differences and changes in retrieved hits across ten new study pairs](conditional/results/joint.png)
 
-## Recalibrating the risk of changing a gene-pair shortlist · 0.4.0rc4
+### Recalibrating the risk of changing a gene-pair shortlist
 
 [Installation, prediction and complete reproduction](calibrated/README.md) · [Locked plan](https://github.com/sunmy1129/PairCover/blob/4033efc/calibrated/PLAN.md) · [External studies](calibrated/results/studies.csv) · [Primary test](calibrated/results/primary.csv)
 
@@ -56,7 +60,7 @@ The new command `paircover-calibrated` recalibrates replacement risks using 13 h
 
 ![Original and revised risk estimates, differences in Brier score and mean shortfall across four RNA-seq and four array targets](calibrated/results/calibration.png)
 
-## Learning when cross-cohort transfer can displace a useful gene pair · 0.4.0rc3
+### Learning when cross-cohort transfer can displace a useful gene pair
 
 [Predict, audit and reproduce](risk/README.md) · [Pre-evaluation record](risk/EXTERNAL.md) · [Project results](risk/results/study.csv) · [Calibration](risk/results/audit.csv)
 
@@ -66,7 +70,7 @@ Across three additional GEO comparisons, the frozen selector averaged 62.733 hit
 
 ![Differences in retrieval relative to ridge and predicted versus observed harmful replacements in ten retrospective projects and three additional GEO comparisons.](risk/results/risk.png)
 
-## Reliability-aware gene-pair ranking under cross-cohort distribution shift
+### Reliability-aware gene-pair ranking under cross-cohort distribution shift
 
 [Independent cohort evaluation](confirmation/README.md) · [Frozen plan](confirmation/PLAN.md) · [Project results](confirmation/results/projects.csv) · [Paired tests](confirmation/results/contrasts.csv)
 
@@ -74,7 +78,7 @@ We locked the rc2 split-half score and two comparisons before evaluating ten add
 
 ![Ten new projects. The mean adaptive difference is plus 0.750 against ridge and minus 0.225 against a constant weight. The largest deficit is in PCPG.](confirmation/results/confirmation.png)
 
-## Cross-platform gene-pair ranking · 0.4.0rc2
+### Cross-platform gene-pair ranking
 
 [Install, predict and reproduce](crossplatform/README.md) · [Analysis plan](crossplatform/PROTOCOL.md) · [Project-level results](crossplatform/results/extra_projects.csv) · [Component refits](crossplatform/results/component_effects.csv)
 
@@ -82,13 +86,13 @@ The new `paircover-tail` command ranks 100 pairs using tail classification, matc
 
 ![Per-project retrieval, avoided shortfall, and the change in local retrieval after adding reliability features](crossplatform/results/effects.png)
 
-## Reliability-aware pair ranking · 0.4.0rc1
+### Reliability-aware pair ranking
 
 Rank 100 candidate gene pairs from a small expression panel and limit replacements of the local shortlist when a reference bank may be unreliable. [Installation, algorithm, calibrated weights, and benchmark](benchmark/README.md). The guard reduced losses under simulated misalignment at a cost in clean-data retrieval. The two final comparisons do not establish superiority over matched ridge or fixed averaging.
 
 ![Held-out recovery and shortfall under shared reference gene relabelling](benchmark/results/risk.png)
 
-## Overlapping modules · 0.3.0
+### Overlapping modules
 
 PairCover learns overlapping gene modules from gene expression data. It fits at most two module memberships per gene and evaluates transfer to other cohorts separately from agreement after refitting.
 
@@ -98,11 +102,11 @@ PairCover learns overlapping gene modules from gene expression data. It fits at 
 
 The figure reports PairCover minus each comparator for six paired studies. Positive values are violet and negative values are jade. A transfer gain does not imply stronger reconstruction after refitting. See the [secondary membership controls](replication/figures/second_labels.png) and the [results by endpoint](replication/results/).
 
-## Reproduce the 0.3.0 analyses
+### Reproduce the module analyses
 
 The Python source is in paircover/. The example/ directory contains small test inputs. For the Python environment, install the dependencies in replication/requirements.txt from the root directory. Installation of the wheel and a command-line demonstration are described below. R and WGCNA are needed to repeat the full analyses.
 
-## Check the supplied results
+### Check the supplied results
 
 ~~~sh
 python3 -m pip install -r replication/requirements.txt
@@ -113,7 +117,7 @@ python3 manuscript_analysis/tables.py
 
 The offline suite checks the implementation, fixed result tables, saved estimates and comparisons. The figures command regenerates Figures 1 and 2 as PDF, SVG and PNG in replication/figures using the saved scores in replication/results. The tables script reads the frozen exports under manuscript_analysis/data and writes the LaTeX table rows. The offline checks do not refit all models.
 
-## Check the coverage analysis
+### Check the coverage analysis
 
 For the 18 combinations of tissue and gene coverage in Table 4, use the six primary TCGA files listed in manuscript_analysis/Supplementary_Table_S1.csv. Store the original compressed files as THCA.gz, PRAD.gz, OV.gz, SKCM.gz, STAD.gz and KIRC.gz. The script checks their SHA-256 digests, rebuilds the mapped panels and compares recalculated quantities with data/common.csv.
 
@@ -121,15 +125,15 @@ For the 18 combinations of tissue and gene coverage in Table 4, use the six prim
 python3 manuscript_analysis/recheck.py /path/to/TCGA
 ~~~
 
-## GEO to TCGA replication
+### GEO to TCGA replication
 
 Start with [the cross-platform protocol and run guide](replication/README.md). The original experiment appears below. For the complete set of tests and structural checks, run `bash replication/run.sh offline` from this directory. Use `bash replication/run.sh all` for the GEO to TCGA experiments and follow-up. This latter command uses the frozen historical calibration tables and source memberships included in this archive.
 
-## Command-line interface
+### Command-line interface
 
 Learn an overlapping cover from a source expression study and separate reference studies. A small linear model is calibrated on earlier source–target pairs. It scores gene pairs before the discrete search. This is research software for gene panels.
 
-## Run a small example
+### Run a small example
 
 From the unzipped directory, use a fresh virtual environment. Python 3.11.15 was used for the study. NumPy, pandas, SciPy and Matplotlib versions are in requirements.txt. The bundled pure Python wheel contains the precomputed deployment coefficients.
 
@@ -137,7 +141,7 @@ From the unzipped directory, use a fresh virtual environment. Python 3.11.15 was
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
-python3 -m pip install --no-deps packages/paircover-0.3.0-py3-none-any.whl
+python3 -m pip install --no-deps packages/paircover-*-py3-none-any.whl
 python3 code/demo.py demo
 paircover-learn --expression demo/source.csv --reference demo/one.csv --reference demo/two.csv --out fitted
 paircover score --membership fitted/membership.csv --target demo/target.csv
@@ -148,7 +152,7 @@ The demonstration uses simulated data and only two references. The directory nam
 
 The fit returns membership.csv (zero, one or two memberships), audit.json (trace, preprocessing checks, input digests and coefficients) and pairs.csv.gz (learned direction and a separate locally adjusted ranking). A weak source spectrum or an uninformative source seed can prevent fitting. The score command maps the supplied target to the frozen panel and evaluates correlation with absolute Pearson on all mapped unordered pairs. Constant predictions have undefined correlation. The CLI deployment weights use all historical tasks. Reproduce the study with the scripts below, which omit the matching historical tissue before evaluating each direction.
 
-## Reproduce the experiment
+### Reproduce the experiment
 
 1. To verify an untouched archive on macOS, run `shasum -a 256 -c SHA256SUMS`. Linux users can run `sha256sum -c SHA256SUMS`. The offline command above runs the unit tests and checks the included outputs. No raw data or R installation is needed for that check.
 2. Use a separate copy for full replay. The script regenerates coefficients, result tables and figures in place. Use R 4.5.3 with WGCNA 1.74 and its dependencies on the Rscript path. Bash and curl are required. Run `bash code/replay.sh all`. The default input cache is .work/inputs. Change the scratch location with `WORK=/absolute/path/to/scratch bash code/replay.sh all`. Use PY to select a Python executable. Keep network access for uncached files and reserve a few GB of disk space.
@@ -156,7 +160,7 @@ The fit returns membership.csv (zero, one or two memberships), audit.json (trace
 4. To check new output against raw targets, use `PYTHONPATH=.:code python3 code/check.py .work` with the correct cache root. Full replay checks fitted masks against each target and validates source hashes. The offline check verifies the original freeze and expects byte-identical historical moments and coefficients. After a rebuild, use the full check because numerical libraries, timing and binary formats may vary.
 5. To rebuild the wheel, install setuptools and wheel and run `bash code/wheel.sh`. Use a clean working directory for rebuilds. To redraw the plots only, run `PYTHONPATH=.:code python3 code/figures.py`.
 
-## Read the exploratory GEO results
+### Read the exploratory GEO results
 
 | File under results | Contents |
 |---|---|
@@ -176,14 +180,14 @@ best3 and bestAll are per-tissue maxima on the evaluation outcome. They are deli
 
 The actual transfer estimates are in summary.csv. Only comparisons to Mean and best3 at 300 are primary. The gate column applies the same descriptive rule to each comparator for convenience. It is unrelated to statistical significance. A thousand bootstrap samples condition on the fitted models and resample target columns within each tissue. The addenda code/addendum.json and code/filter_design.json were written after the primary results. Protein evidence is never a fit input.
 
-## Data credit
+### Data credit
 
 Use the GEO accessions in the manifests and cite their source studies. The protein checks use [hu.MAP 3.0](https://doi.org/10.1038/s44320-025-00121-5), CORUM, Complex Portal, BioPlex, HGNC and [HuRI](https://doi.org/10.1038/s41586-020-2188-x). The published HuRI file was retrieved from [CCSB](https://interactome-atlas.org/download) on 2026-12-18. Credit the Center for Cancer Systems Biology at Dana-Farber Cancer Institute, NHGRI of NIH, the Ellison Foundation in Boston and the Dana-Farber Cancer Institute Strategic Initiative. The downloaded HuRI file has 52,548 rows. Its pinned content is used in preference to the rounded or differing catalog count. Analyses use annotated pairs only as known positives. Missing interactions may be untested.
 
 Use `PYTHONPATH=.:code python3 code/compare.py results /path/to/replay/results` to compare a second result set, including gene memberships and fitted weights. The comparison omits elapsed seconds. A numerical tolerance is used for floating point columns. Investigate any change in cluster labels or data releases before drawing conclusions.
 
 
-## Contributors and license
+### Contributors and license
 
 - **Mingyu Sun** — Methodology, Software, Formal analysis, Validation, Visualization.
 - **Weixiong Zhang** — Conceptualization, Supervision, Writing – review & editing.

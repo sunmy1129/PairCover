@@ -1,6 +1,6 @@
 {
   "title": "PairCover: budget-matched transferable gene-pair ranking",
-  "version": "0.4.0rc9",
+  "version": "1.0.0",
   "upload_type": "software",
   "creators": [
     {
@@ -12,7 +12,7 @@
       "affiliation": "The Hong Kong Polytechnic University"
     }
   ],
-  "description": "<p>PairCover learns gene-pair recurrence across expression studies and ranks candidates at matched replacement counts. The release includes fitted weights, training and evaluation scripts, a synthetic example, cohort manifests and offline checks. Raw expression profiles remain available at the original archives.</p>",
+  "description": "<p>PairCover learns gene-pair recurrence across expression studies and ranks candidates at matched replacement counts. The software includes fitted weights, training and evaluation scripts, a synthetic example, cohort manifests and offline checks. Raw expression profiles remain available at the original archives.</p>",
   "keywords": [
     "gene co-expression",
     "overlapping gene modules",

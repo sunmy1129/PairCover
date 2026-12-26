@@ -1,6 +1,6 @@
 # Reliability-aware gene-pair ranking
 
-This is the 0.4.0rc1 research candidate. The existing module utilities and archived 0.3.0 analyses remain separate. The new endpoint is recovery of a target association shortlist from a small source study. It does not identify physical binding or causality. The ranking code neither uses functional annotations nor fits communities.
+This benchmark describes reliability-aware ranking. The module utilities and archived module analyses remain separate. The new endpoint is recovery of a target association shortlist from a small source study. It does not identify physical binding or causality. The ranking code neither uses functional annotations nor fits communities.
 
 ## Use a source panel
 
@@ -56,7 +56,7 @@ The evaluator always reads the frozen deployment model or the archived pilot. Th
 
 Read [the pilot plan](PILOT.md) and [the revised plan](PROTOCOL.md) in order. The design record was local. Neither round was publicly preregistered. Commit 6cc4d95 froze the revision before final scoring. Commit 37d014e isolated the duplicate failure. Datasets were selected on metadata and feasibility. A new accession does not establish independent donors.
 
-| Set | Pairs | Local | Ungated | Protected | Fixed | 0.3.0 | Matched ridge |
+| Set | Pairs | Local | Ungated | Protected | Fixed | Module baseline | Matched ridge |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Previous evaluations | 8 | 70.000 | 80.631 | 79.188 | 80.000 | 83.213 | 82.038 |
 | Additional pilot comparisons | 3 | 62.450 | 71.950 | 70.350 | 86.100 | 83.717 | 85.033 |

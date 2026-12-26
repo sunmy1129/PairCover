@@ -1,4 +1,4 @@
-# PairCover gene-pair ranking · 0.4.0rc2
+# PairCover gene-pair ranking
 
 The task is to nominate 100 pairs from a small discovery cohort that are among the largest absolute Pearson correlations in a separate cohort. The target is used for evaluation. No target expression, pathways, functional terms or clinical labels are accepted by the prediction command. A high score is an expression association. It carries no claim of direct interaction or causality.
 

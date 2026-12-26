@@ -1,4 +1,4 @@
-# PairCover 0.4.0rc9
+# PairCover
 
 [Locked design](https://github.com/sunmy1129/PairCover/blob/b9c07e0/robustrank/PLAN.md) · [Secondary checks](https://github.com/sunmy1129/PairCover/blob/f1faf92/robustrank/SECONDARY.md) · [Study pairs](results/sites.csv) · [Four primary contrasts](results/tests.csv) · [Block means](results/blocks.csv) · [List accounting](results/changes.csv)
 

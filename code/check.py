@@ -1,7 +1,7 @@
 """Recompute reported contrasts and inspect primary outputs. No dependence on the author kit."""
 
 from pathlib import Path
-import hashlib, sys, json
+import hashlib, sys, json, tomllib
 from zipfile import ZipFile
 import numpy as np
 import pandas as pd
@@ -24,7 +24,8 @@ def check(w=None):
         if w and f in ("results/weights.csv", "results/contrast_moments.npz"):
             continue
         assert hashlib.sha256(Path(f).read_bytes()).hexdigest() == h, f
-    wheel = Path("packages/paircover-0.3.0-py3-none-any.whl")
+    version = tomllib.loads(Path("pyproject.toml").read_text())["project"]["version"]
+    wheel = Path(f"packages/paircover-{version}-py3-none-any.whl")
     if wheel.exists():
         with ZipFile(wheel) as z:
             for p in Path("paircover").glob("*.py"):

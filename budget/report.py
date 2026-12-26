@@ -70,7 +70,7 @@ header{color:#65418e;letter-spacing:.08em;font-weight:700}h1{line-height:1.25;fo
 section{display:none}.sub{font-weight:600;color:#533879}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.cards div{padding:16px;background:#fff;border:1px solid #e9e6ef;border-radius:9px;font-size:13px}b{display:block;font-size:28px;line-height:1.5;color:#006f60}.scroll{overflow:auto;border:1px solid #e6e2ed;border-radius:9px}table{border-collapse:collapse;width:100%;background:white;white-space:nowrap;text-align:right}tr{border-bottom:1px solid #ebe8f1}th,td{padding:9px 12px}th:first-child{text-align:left}small{display:block;color:#6a6474;font-weight:400}thead,tfoot{color:white;background:#4f386a}tbody tr:first-child{background:#eee9f6;font-weight:700}tr:hover td{background:#f5f4fa}.up{color:#006f60;font-weight:700}.down{color:#67428c;font-weight:700}footer{font-size:13px;color:#655e72;margin-top:20px}@media(max-width:760px){.cards{grid-template-columns:1fr 1fr}label{padding:.4em .7em}.cards div{padding:10px}table{font-size:13px}}@media print{body{padding:0;font-size:11px}label{display:none}th,td{padding:4px}.scroll{overflow:visible}}
 """
     + css
-    + """</style><header>PAIRCOVER &nbsp; / &nbsp; 0.4.0rc7</header><h1>同样替换名额下，哪些基因对能跨队列复现？</h1>
+    + """</style><header>PAIRCOVER</header><h1>同样替换名额下，哪些基因对能跨队列复现？</h1>
 <p>每组研究抽样 20 次，每次从 20 个来源样本选出 300 个基因。每份清单提名 100 对。进入目标队列绝对相关性前 5% 计为命中。损失是每次抽样比 ridge 少的命中数，超过 ridge 时记为零。表中“新”表示 PairCover。</p>
 """
     + controls

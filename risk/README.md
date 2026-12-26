@@ -1,6 +1,6 @@
 # Learning the risk of replacing a gene pair
 
-PairCover 0.4.0rc3 adds a separate research command. [Development plan](PLAN.md) · [External study list and protocol](https://github.com/sunmy1129/PairCover/blob/f51b823/risk/EXTERNAL.md) · [Frozen predictor](https://github.com/sunmy1129/PairCover/tree/f51b823/paircover) · [Per-study results](results/study.csv).
+PairCover includes a separate research command for the risk analysis. [Development plan](PLAN.md) · [External study list and protocol](https://github.com/sunmy1129/PairCover/blob/f51b823/risk/EXTERNAL.md) · [Frozen predictor](https://github.com/sunmy1129/PairCover/tree/f51b823/paircover) · [Per-study results](results/study.csv).
 
 ## Question and evidence
 

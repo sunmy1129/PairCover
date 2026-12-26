@@ -1,10 +1,12 @@
-# Locked external comparison for 0.4.0rc9
+# PairCover external comparison
+
+[Original locked protocol](https://github.com/sunmy1129/PairCover/blob/b9c07e057817e6b000ec263189a80c719fd67e5f/robustrank/PLAN.md). The study rules below are unchanged. The heading and historical study label have been shortened.
 
 This file, model weights and analysis scripts precede computation of the new target ranks. The separate intake commit will record the usable rows and input checksums. This is a public analysis lock, not a registry entry. No new study is reserved for tuning.
 
 ## Development and data boundaries
 
-* The 59 previous study comparisons supply training labels (1,180 panels). The 48 expression series from the two earlier rc8 evaluations supply features only in this experiment. Their outcomes informed the direction of this research. They cannot count as new tests.
+* The 59 previous study comparisons supply training labels (1,180 panels). The 48 expression series from the two earlier admission evaluations supply features only in this experiment. Their outcomes informed the direction of this research. They cannot count as new tests.
 * Five folds keep the 15 manually grouped study families in fit9.py together. They do not isolate every related tissue. Choice of features, folds, blending and decision roles was exploratory. At fixed blend 0.25 the highest historical mean of hits minus shortfall among the 25 combinations used full retention and marginal admission. No selection-adjusted inference is made on those data.
 * The 14 candidate pairs in intake9.py were chosen for compatible tissue or disease annotations, assay mapping and availability. Some headers and mapping counts were known when this plan was made. Use every complete, eligible pair. Exclude only unavailable inputs, duplicate identifiers or profiles, inadequate mapping or sample size and intake failures documented in inputs.json. Allow resumable retrieval of partial downloads. No replacements. Use target gene availability but no target ranking, expression values or covariates in the decision. A measurement mask depends on preprocessing of both assays.
 * In each direction sample 20 source profiles without replacement 20 times with the fixed seeds. Choose 300 high-variance source genes and order all measurable pairs by absolute target Pearson correlation across the entire opposite cohort. A hit has rank at most floor(N/20). Ties follow row-major pair index order.

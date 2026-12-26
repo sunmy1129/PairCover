@@ -118,7 +118,7 @@ section{display:none}section+section{margin-top:22px}h2{font-size:20px;color:#50
 """
     + css
     + """</style>
-<header>PAIRCOVER　/　0.4.0rc8</header>
+<header>PAIRCOVER</header>
 <h1>保留相同的基因对，换一种补入顺序有用吗？</h1>
 <p>两轮研究使用不同队列，分别检验两个问题。每轮包含 12 组 GEO 配对。每次从 20 份来源表达谱中选取 300 个基因。提名的基因对进入目标队列绝对相关性前 5% 计为命中。损失是每次抽样比 ridge 少的命中数，超过 ridge 时记为零。命中差和避免的损失均以正值表示改善。</p>
 <p>切换两轮实验的替换名额。实际匹配沿用固定权重相对于 ridge 的替换数。</p>
