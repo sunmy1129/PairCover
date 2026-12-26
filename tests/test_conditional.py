@@ -65,3 +65,23 @@ class TestJoint(unittest.TestCase):
     def test_zero_value(self):
         p = np.array([[0.12, 0.8, 0.08], [0.3, 0.6, 0.1]])
         self.assertEqual(len(model.guarded(p, p)[0]), 0)
+
+    def test_cli_on_bundled_data(self):
+        from paircover.conditional_cli import run
+        import tempfile, json, csv
+        from pathlib import Path
+
+        demo = Path(__file__).resolve().parents[1] / "calibrated/example"
+        with tempfile.TemporaryDirectory() as d:
+            output = Path(d) / "predictions"
+            args = (demo / "source.csv", sorted(demo.glob("ref*.csv")), output)
+            run(*args)
+            for method in ["ridge", "pooled", "shortlist"]:
+                with (output / (method + ".csv")).open() as f:
+                    self.assertEqual(len(set(map(tuple, list(csv.reader(f))[1:]))), 100)
+            record = json.loads((output / "diagnostics.json").read_text())
+            self.assertGreaterEqual(
+                record["pooled_value_chosen"] + 1e-10, 0.9 * record["pooled_value"]
+            )
+            with self.assertRaises(FileExistsError):
+                run(*args)

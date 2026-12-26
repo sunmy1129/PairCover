@@ -69,7 +69,7 @@ def run(source, refs, dest, available=None):
     ).to_csv(dest / "exchanges.csv", index=False)
     for name, index in [
         ("shortlist", out["chosen"]),
-        ("ridge", raw["baseline"]),
+        ("ridge", out["baseline"]),
         ("pooled", out["anchor"]),
     ]:
         assert len(np.unique(index)) == 100 and keep[index].all()

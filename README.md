@@ -1,5 +1,15 @@
 # PairCover
 
+## Joint prediction of gene-pair replacement outcomes · 0.4.0rc5
+
+[Run the model and reproduce the analysis](conditional/README.md) · [Frozen plan](https://github.com/sunmy1129/PairCover/blob/fa3b4db/conditional/PLAN.md) · [Study pairs](conditional/results/studies.csv) · [Tests](conditional/results/tests.csv) · [Ablations](conditional/results/policy_summary.csv)
+
+The new command `paircover-conditional` estimates whether the old and proposed gene pairs will both recur, neither will recur or just one will recur. It constrains expected gain under a pooled recalibration model. It accepts source and reference profiles without target expression.
+
+Across ten new GEO comparisons, joint and pooled Brier scores were 0.12169 and 0.12444 (two-sided P = 0.1211). Mean hits per 100 nominations were 76.235 for guarded joint selection, 76.025 for pooled calibration and 75.205 for matched ridge. The retrieval criteria passed. The risk criterion did not. The unguarded joint selector and constant-weight control each retrieved more hits with lower average shortfall than the guarded selector. No previously published command was replaced.
+
+![Forecast and observed rates, Brier differences and changes in retrieved hits across ten new study pairs](conditional/results/joint.png)
+
 ## Recalibrating the risk of changing a gene-pair shortlist · 0.4.0rc4
 
 [Installation, prediction and complete reproduction](calibrated/README.md) · [Locked plan](https://github.com/sunmy1129/PairCover/blob/4033efc/calibrated/PLAN.md) · [External studies](calibrated/results/studies.csv) · [Primary test](calibrated/results/primary.csv)
