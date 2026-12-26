@@ -1,0 +1,25 @@
+# Budget-matched transferable gene-pair ranking
+
+## Development and timing
+
+All 45 comparisons after the original 18-project model are development, including the previous 14-pair evaluation. On those 14 studies the two earlier risk contrasts and three retrieval contrasts missed their joint target. Matched selection was a favourable secondary result. This motivates an independent, single-batch test. Keep the upstream models and 10 expression references unchanged. None of the 45 studies supplies an external test endpoint here.
+
+The two probability estimators use the historical set of 25 measurements, absolute and panel-relative. Fit per-project balanced binary histogram boosting on 220,158 candidate observations grouped into 900 panels. For tuning, predict each project with the models fitted outside its fold. Folds are the alphabetically sorted project index modulo five. Select the two fixed-score weights separately from 0 through 1 in steps of 1/8, and a shared disagreement scale from 0, 1/4, 1/2, 1 and 2. Maximize average hits minus average positive shortfall relative to ridge. Equal utility selects the first grid entry in retain, recruit, radius order. Refit both estimators on all 45 projects. Development estimates are selection diagnostics.
+
+## Decision
+
+For the 300 highest-variance genes in 20 source profiles, union the top 200 eligible pairs per score from ridge, the original blend, adaptive and fixed weighting. Availability uses the processed target gene list, with no target correlations as predictors. Let R and F be the ridge and fixed-weight lists of size 100. Set K to the number of elements in F outside R. All matched rules keep exactly 100−K incumbents and admit exactly K other pairs. K is a count of substitutions relative to R, not a bound on experimental cost. The lists can contain different gene sets and share different endpoints.
+
+For each candidate, average the two probability estimates a and b as q. Standardize q and the fixed score over the pool with sample deviations floored at 0.01. The centre is (1−w) z(q) + w z(fixed), with w = 1/8 inside R and 3/8 outside. Set the radius to (1−w) times 0.5 times |a−b| divided by twice the floored deviation of q. Within each stratum rank by centre plus radius for elements of F, centre minus radius otherwise. This maximizes worst-case score advantage over F inside the specified box. It provides no probability coverage guarantee and no assurance of higher realized hits. For explicit quotas 5, 10 and 20, build a new feasible F by ranking the fixed score within both strata.
+
+## External cohort construction
+
+Freeze model, equations, candidate list in input_pairs.py and evaluation code before target scoring. Intake follows public availability, phenotype or tissue compatibility and feasible mappings. Require at least 20 source and 18 target profiles, complete probes under historical processing, over 1,000 shared mapped genes and 2,000 eligible pairs per panel. Apply the frozen sample filters. Exclude repeated identifiers or raw profile hashes relative to earlier screens where available. One comparison belongs to the same multi-centre programme as an earlier GEO accession. Record its omission as a sensitivity analysis. Accessions and fingerprints cannot prove that all donors are distinct. No performance-based removal, enrolment or tuning. Record before scoring every inclusion and exclusion and the checksums of the accessible inputs. Use the order of the eligible manifest for seeds 742916 plus zero-based row.
+
+## Primary decision
+
+Sample 20 source profiles without replacement, 20 times. A hit belongs to the top floor(eligible/20) absolute target Pearson correlations with ties in upper-triangle order. For a list of 100 nominations compute H, the hit count, and S = max(H_ridge − H, 0). Average each over the 20 panels of a study before comparing methods. The project pair is the unit of inference. Repeated panels, genes and gene pairs are not independent replicates.
+
+Require both contrasts to pass a right-tailed exact paired sign-flip test at 0.025. The two differences are H_proposed − H_fixed and S_fixed − S_proposed. Positive values favour the proposed method. Both tests use all projects, including ties. This intersection-union rule supports a joint superiority claim only if both pass. Assume independent symmetric study differences at the respective null boundary. Also provide unadjusted two-sided sign-flip P, a paired descriptive t interval, omission range and an exact sign-only sensitivity excluding ties. No noninferiority margin, no rescue test.
+
+Other comparisons are descriptive. Compare removal of the radius, shared weights, the matched 31- and 45-project model, unconstrained ranking, separate heads, pure recurrence, ranking within strata by ridge, explicit quotas, recurrence at the stricter 1% threshold, hit decomposition into retained and recruited pairs, and frequency below ridge. Report sensitivity by platform, minimum target size, affiliation and blood-derived material. Do not treat a secondary result as a new primary test.

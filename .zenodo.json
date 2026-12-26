@@ -1,6 +1,6 @@
 {
   "title": "PairCover: reliability-aware gene-pair ranking and overlapping gene modules",
-  "version": "0.4.0rc5",
+  "version": "0.4.0rc7",
   "upload_type": "software",
   "creators": [
     {
@@ -12,7 +12,7 @@
       "affiliation": "The Hong Kong Polytechnic University"
     }
   ],
-  "description": "<p>PairCover provides a gene-pair ranking workflow with joint estimation of incumbent and entrant outcomes and a constraint on predicted gain. This research version contains fitted models, synthetic test data, a test suite, data manifests and scoring records for a new GEO study batch. Prior module and cross-platform analyses are retained. Raw expression data are obtained from public repositories.</p>",
+  "description": "<p>PairCover learns gene-pair recurrence across expression studies and ranks candidates at matched replacement counts. The release includes fitted weights, training and evaluation scripts, a synthetic example, cohort manifests and offline checks. Raw expression profiles remain available at the original archives.</p>",
   "keywords": [
     "gene co-expression",
     "overlapping gene modules",
