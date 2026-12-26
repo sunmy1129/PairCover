@@ -244,6 +244,9 @@ def predict(F, inc, entr, Z, p, fit):
 def shortlist(source, references, keep=None, fit=None):
     if keep is None:
         keep = np.ones(len(I), bool)
+    # Match the row layout of the locked panel extractor before any reductions.
+    source = np.ascontiguousarray(source, dtype=float)
+    references = [np.ascontiguousarray(v, dtype=float) for v in references]
     pool, F, inc, entr, Z, p = panel(source, references, keep)
     v = predict(F, inc, entr, Z, p, load() if fit is None else fit)
     idx = np.argsort(-v["score"], kind="stable")[:100]

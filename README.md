@@ -1,5 +1,15 @@
 # PairCover
 
+## Ranking candidates by recurrence · 0.4.0rc6
+
+[Run and reproduce](multirank/README.md) · [Locked design](https://github.com/sunmy1129/PairCover/blob/06c4066/multirank/PLAN.md) · [Eligible pairs](https://github.com/sunmy1129/PairCover/blob/2f1e3a5/multirank/results/studies.csv) · [Tests](multirank/results/tests.csv)
+
+The new command `paircover-multirank` predicts recurrence for a union of candidate pairs. The same estimates inform a separate forecast of harm on the original matched proposals. In 14 new GEO comparisons no primary contrast met the prespecified one-sided threshold of 0.025. The new method retrieved 79.486 hits versus 79.050 with fixed weights, with more replacements and greater mean shortfall. The study-averaged loss Brier was 0.14642 versus 0.14864 for the reduced refit.
+
+A prespecified secondary control matched the number of replacements from ridge. It recovered 79.739 hits with 0.454 shortfall, compared with 79.050 and 0.775 for fixed weighting. A separate marginal product forecast gave a Brier of 0.14575. Both are available with the optional --matched switch for further study. The original primary evaluation remains unchanged.
+
+![Study-level forecast accuracy, Brier differences and retrieval for 14 study pairs](multirank/results/ranking.png)
+
 ## Joint prediction of gene-pair replacement outcomes · 0.4.0rc5
 
 [Run the model and reproduce the analysis](conditional/README.md) · [Frozen plan](https://github.com/sunmy1129/PairCover/blob/fa3b4db/conditional/PLAN.md) · [Study pairs](conditional/results/studies.csv) · [Tests](conditional/results/tests.csv) · [Ablations](conditional/results/policy_summary.csv)

@@ -8,9 +8,10 @@ from .cli import sha
 from .reliable_cli import align
 from .multirank import shortlist
 from .risk import I, J
+from .matched import matched_shortlist
 
 
-def run(source, refs, dest, available=None):
+def run(source, refs, dest, available=None, *, matched=False):
     dest = Path(dest)
     if dest.exists():
         raise FileExistsError("Choose a new output directory")
@@ -21,7 +22,7 @@ def run(source, refs, dest, available=None):
             genes, Path(available).read_text(encoding="utf-8-sig").splitlines()
         )
         keep = ok[I] & ok[J]
-    out = shortlist(mats[0], mats[1:], keep)
+    out = (matched_shortlist if matched else shortlist)(mats[0], mats[1:], keep)
     dest.mkdir(parents=True)
     idx = out["chosen"]
     pd.DataFrame(
@@ -47,7 +48,10 @@ def run(source, refs, dest, available=None):
         eligible=int(keep.sum()),
         candidates=out["size"],
         proposals=len(a),
-        note="Risks refer to the original matched proposals, not the final list. There is no budget on replacements.",
+        policy="secondary_matched_count" if matched else "primary",
+        forecast="secondary_marginal_product" if matched else "primary",
+        replacement_count=out.get("changes"),
+        note="Forecasts describe the original proposals only. The matched policy and marginal product are exploratory outputs.",
         model_sha256={
             k: sha(Path(__file__).with_name(k + ".json"))
             for k in ("tail", "risk", "multirank")
@@ -69,8 +73,13 @@ def main():
     parser.add_argument(
         "--available", help="Optional headerless list, one measurable gene per line"
     )
+    parser.add_argument(
+        "--matched",
+        action="store_true",
+        help="Report the secondary count-matched list and marginal-product diagnostic instead of the primary outputs",
+    )
     args = parser.parse_args()
-    run(args.source, args.references, args.out, args.available)
+    run(args.source, args.references, args.out, args.available, matched=args.matched)
 
 
 if __name__ == "__main__":

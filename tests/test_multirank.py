@@ -46,6 +46,9 @@ class TestJointPool(unittest.TestCase):
         r = [self.rng.normal(size=(300, 40)) for _ in range(10)]
         keep = (m.I < 160) & (m.J < 160)
         x = m.shortlist(s, r, keep)
+        alt = m.shortlist(np.asfortranarray(s), [np.asfortranarray(a) for a in r], keep)
+        for key in ("chosen", "score", "loss"):
+            np.testing.assert_array_equal(alt[key], x[key])
         self.assertEqual(len(set(x["chosen"])), 100)
         self.assertTrue(keep[x["chosen"]].all())
         self.assertTrue(np.all(np.diff(x["score"]) <= 0))
