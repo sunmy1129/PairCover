@@ -1,5 +1,17 @@
 # PairCover
 
+## Split retention and admission · 0.4.0rc9
+
+[Reproduction guide](robustrank/README.md) · [Locked plan](https://github.com/sunmy1129/PairCover/blob/b9c07e0/robustrank/PLAN.md) · [Sample manifest](https://github.com/sunmy1129/PairCover/blob/d2a55c0/robustrank/results/sites.csv) · [Four primary tests](robustrank/results/tests.csv) · [Block effects](robustrank/results/blocks.csv) · [Offline report](robustrank/results/report.html)
+
+The new rule uses neighbourhood agreement to retain ridge pairs and unweighted archive summaries to admit alternatives. On 14 new GEO pairs in 13 blocks, it obtained 68.423 hits per 100, versus 68.043 without the auxiliary archive, 68.318 with one archive mean, 68.304 with nine marginal summaries, and 67.382 with fixed weighting. All changed 9.591 pairs on average. The mean deficit relative to ridge was 0.305 versus 0.391 without the archive. None of the four prespecified comparisons met the one-sided Holm-adjusted 0.025 threshold.
+
+The matched retention comparison holds every incoming pair fixed. Context added 0.119 hits per 100 (adjusted P = 0.25781). It improved seven blocks and reduced retrieval in six. Cross-platform and same-platform differences from the archive-mean refit were +0.277 and −0.170. These subgroup comparisons are descriptive. See the [three matched shuffles](robustrank/results/control_means.csv) and [accounting of changed pairs](robustrank/results/changes.csv).
+
+Run \`paircover-context robustrank/results/new.npz --panel 0 --out nominations.csv\` after installation. The offline verifier regenerates all 560 nomination lists without using outcome arrays for prediction. The command \`python robustrank/verify9.py\` also checks the study-level results from the released labels.
+
+![Paired differences in hit count and positive deficit across 13 study blocks](robustrank/results/blocks.png)
+
 ## Matched admission under fixed retention · 0.4.0rc8
 
 [Methods and reproduction](increment/README.md) · [First test](increment/results/external_tests.csv) · [Separate follow-up](increment/results/follow_tests.csv) · [List audit](increment/results/slot_means.csv) · [Offline comparison](increment/results/report.html)
