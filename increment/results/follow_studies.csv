@@ -1,0 +1,13 @@
+project,block,first,second,platform_a,platform_b,n_a,genes_a,transform_a,n_b,genes_b,transform_b,shared
+Nasal,Airways,GSE19187,GSE41861,GPL6244,GPL570,38,16833,supplied,57,14745,supplied,13437
+Bronchial,Airways,GSE4115,GSE43696,GPL96,GPL6480,90,12369,supplied,108,17743,supplied,12069
+Pulmonary,Pulmonary,GSE31547,GSE3141,GPL96,GPL570,30,12369,supplied,111,20423,log2p1,12369
+Skeletal,Skeletal,GSE6011,GSE28422,GPL96,GPL570,37,12369,supplied,27,20423,log2p1,12369
+Prostatic,Prostatic,GSE8218,GSE70768,GPL96,GPL10558,144,12369,supplied,125,17264,supplied,11934
+Oral,Oral,GSE3292,GSE23558,GPL570,GPL6480,36,20423,supplied,27,17743,supplied,17743
+Glioma,Glioma,GSE36245,GSE53733,GPL570,GPL570,46,18525,log2p1,70,20423,supplied,18525
+Colonic,Colonic,GSE18105,GSE83889,GPL570,GPL10558,77,20423,supplied,101,17266,supplied,17266
+Breast,Breast,GSE20271,GSE37751,GPL96,GPL6244,178,12369,log2p1,61,16833,supplied,11684
+Pancreas,Pancreas,GSE28735,GSE55643,GPL6244,GPL6480,45,16813,supplied,45,13271,supplied,12368
+Ovarian,Ovarian,GSE12172,GSE51373,GPL570,GPL570,60,18619,supplied,28,20423,log2p1,18619
+Follicular,Follicular,GSE27155,GSE82208,GPL96,GPL570,23,12362,supplied,52,20130,supplied,12251
