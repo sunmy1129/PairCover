@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software if you use PairCover in your research."
 title: "PairCover: budget-matched transferable gene-pair ranking"
 type: software
-version: "0.4.0rc7"
+version: "0.4.0rc8"
 authors:
   - family-names: Sun
     given-names: Mingyu

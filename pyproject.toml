@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "paircover"
-version = "0.4.0rc7"
+version = "0.4.0rc8"
 description = "Budget-matched transferable gene-pair ranking and overlapping gene modules"
 authors = [{name = "Mingyu Sun"}, {name = "Weixiong Zhang"}]
 license = "MIT"
@@ -15,6 +15,7 @@ dependencies = ["numpy>=1.26","scipy>=1.11","pandas>=2.2"]
 
 [project.scripts]
 paircover-budget = "paircover.budget_cli:main"
+paircover-admission = "paircover.admission_cli:main"
 paircover-multirank = "paircover.multirank_cli:main"
 paircover = "paircover.cli:main"
 paircover-consensus = "paircover.consensus_cli:main"
@@ -29,7 +30,7 @@ paircover-learn = "paircover.predict_cli:main"
 packages = ["paircover"]
 
 [tool.setuptools.package-data]
-paircover = ["weights.json", "reliable.json", "tail.json", "risk.json", "calibration.json","conditional.json","multirank.json","budget.json"]
+paircover = ["weights.json", "reliable.json", "tail.json", "risk.json", "calibration.json","conditional.json","multirank.json","budget.json","admission.json"]
 
 [project.urls]
 Repository = "https://github.com/sunmy1129/PairCover"
