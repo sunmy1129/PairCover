@@ -1,0 +1,5 @@
+# Eligibility before target ranking
+
+Of 15 pairs screened in the locked plan, 14 passed the common preprocessing rules. The stroke comparison GSE22255 to GSE16561 was excluded before computing any target rankings. Every one of 24,424 probes in GSE16561 has at least one missing entry among the 63 profiles. The historical complete-case transformation leaves zero usable probes. No imputation was introduced. Both series and the platform file remain in the input manifest. The final order in results/studies.csv sets the seeds. The prediction code, parameters and tests are unchanged.
+
+Counts are profiles. Samples are screened against the earlier inventory via accession codes and exact profile hashes where available. Distinct donors and absence of shared processing batches cannot be guaranteed. In the thyroid source the 20 draws only permute the 20 eligible profiles. Eleven pairs change platform, including one array to RNA-seq comparison. Muscle, kidney allograft and skin use GPL570 on both sides. The preprocessed reference bank is fixed throughout.

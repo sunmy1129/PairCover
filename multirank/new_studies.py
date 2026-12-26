@@ -7,7 +7,7 @@ import json, subprocess
 
 DATA = WORK / "data"
 DATA.mkdir(parents=True, exist_ok=True)
-PROJECTS = [
+SCREENED = [
     ("Synovium", "36700", "570", "55235", "96"),
     ("Myocardium", "42955", "6244", "1869", "96"),
     ("Breast", "10810", "570", "25065", "96"),
@@ -24,6 +24,10 @@ PROJECTS = [
     ("Colorectal", "33114", "570", "21815", "6480"),
     ("Skin", "53552", "570", "41664", "570"),
 ]
+
+
+# GSE16561 has no probes surviving the locked complete-case filter.
+PROJECTS = [r for r in SCREENED if r[0] != "Stroke"]
 
 
 def fetch():
@@ -138,6 +142,8 @@ def maps_for_inputs():
 
 def prep():
     fetch()
+    omitted, _ = read("16561", "6883")
+    assert omitted.shape == (24424, 63) and omitted.dropna().empty
     ser, gsm, prof = inventory()
     maps = maps_for_inputs()
     rows = []
