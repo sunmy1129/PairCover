@@ -1,0 +1,7 @@
+# Input lock
+
+The scoring plan is e8d1073. The publicly recorded pre-scoring amendment is 660b9c9. All 12 specified study pairs passed the amended eligibility filters. The 24 expression matrices and their byte counts and checksums are listed in inputs.json. The manifest includes profile counts before drawing panels, platform IDs, numbers of supported genes, transformations and the shared gene count. We have not calculated external recurrence ranks or inspected comparative outcomes at this lock.
+
+We checked the candidate accessions against 330 earlier accessions or inventory entries, 16,723 sample identifier hashes and 13,068 available historical raw-profile hashes in the starting screen. This includes the previous 14 pairs for accession and identifier checks. For the preceding panel we recovered sample identifiers from the GEO headers. Raw expression fingerprints are incomplete across series. We also screened exact raw profiles among the new series. Unique identifiers do not establish independent donors.
+
+GSE7670 excludes the tumour mixture, GSE53157 excludes the commercial RNA pool and GSE9103 excludes YT2, YS1 and OT1, as specified in the amendment. The two muscle pairs share a block. The salivary pair crosses biospecimen compartments and the prostate studies differ in disease composition. The assay availability mask is based on the processed target gene list. Non-finite target correlations and too few measurable pairs remain hard errors. We retain all studies regardless of performance.

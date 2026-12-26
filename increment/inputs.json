@@ -1,0 +1,122 @@
+{
+  "24514": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE24nnn/GSE24514/matrix/GSE24514_series_matrix.txt.gz",
+    "size": 4399983,
+    "sha256": "b9d9a747a1386f77286d6f459eb0d83f9353911aefc8464321e528ac62d77296"
+  },
+  "37364": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE37nnn/GSE37364/matrix/GSE37364_series_matrix.txt.gz",
+    "size": 10944303,
+    "sha256": "60e860718b10087605b0fde9ca83d763e6fb4ed9b3a6f45044d707b9b615deda"
+  },
+  "2603": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2603/matrix/GSE2603_series_matrix.txt.gz",
+    "size": 5971809,
+    "sha256": "f4a5c3efe42e7fd7bb839ccb98fd7460a773cae750360a7e80b4e6861cdcb6ab"
+  },
+  "2990": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2990/matrix/GSE2990_series_matrix.txt.gz",
+    "size": 16680570,
+    "sha256": "d35dd77a3592c59548164752aa328ed828851e7581d48312e9841e0091382e49"
+  },
+  "7451": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE7nnn/GSE7451/matrix/GSE7451_series_matrix.txt.gz",
+    "size": 4164007,
+    "sha256": "b20ec3e3825e4eff97bffd41cd8ba18fd663ac6a180aa16d8e385ca6712b0a92"
+  },
+  "40611": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40611/matrix/GSE40611_series_matrix.txt.gz",
+    "size": 11383228,
+    "sha256": "fdf5f05fcd6c4ac7e3345f8581adbc430a57dc816378c2985848b876375e9b10"
+  },
+  "105261": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE105nnn/GSE105261/matrix/GSE105261_series_matrix.txt.gz",
+    "size": 11256821,
+    "sha256": "2feacb88bc3e0091670611e35a48fcebb0d46f39bb912de3f1319499e7d812f8"
+  },
+  "11151": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE11nnn/GSE11151/matrix/GSE11151_series_matrix.txt.gz",
+    "size": 14899276,
+    "sha256": "58089758434bec859f8c01ad0c987fb1af48826f75e8796570ecee18a1598c9f"
+  },
+  "7670": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE7nnn/GSE7670/matrix/GSE7670_series_matrix.txt.gz",
+    "size": 3312092,
+    "sha256": "f321f33535c8b929f08499e12e3c2a950030b84bfeb47de8ba8bbd32b934dad7"
+  },
+  "12667": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE12nnn/GSE12667/matrix/GSE12667_series_matrix.txt.gz",
+    "size": 9981723,
+    "sha256": "b559ac6424e33164acd2f590a675ceeec12a7e76e377649bf609fd1ac1c071e3"
+  },
+  "994": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSEnnn/GSE994/matrix/GSE994_series_matrix.txt.gz",
+    "size": 3534793,
+    "sha256": "8a880038fb7747a0a0deafaa79f710829b58d5b7f50d0d0c99a8b9c65cfedc91"
+  },
+  "4302": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE4nnn/GSE4302/matrix/GSE4302_series_matrix.txt.gz",
+    "size": 35010940,
+    "sha256": "f272ffcb8be48eab4049945b633730f8efc22519330ce97c258bf56654e06cdc"
+  },
+  "10300": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE10nnn/GSE10300/matrix/GSE10300_series_matrix.txt.gz",
+    "size": 4533033,
+    "sha256": "3d344d2c84fca8a52f70d96447f0e705dd9bc9642b04b3720b35af72fa31c619"
+  },
+  "41613": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE41nnn/GSE41613/matrix/GSE41613_series_matrix.txt.gz",
+    "size": 28797959,
+    "sha256": "5ff6d4aa02979bb357b1baf54246280bc89f4312f32556aa4173d82d8c9d0548"
+  },
+  "53157": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE53nnn/GSE53157/matrix/GSE53157_series_matrix.txt.gz",
+    "size": 4114600,
+    "sha256": "c0156fc15545ae66f5b9a03341ed3380f3924091c99e770fcafec232fe905db8"
+  },
+  "35570": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE35nnn/GSE35570/matrix/GSE35570_series_matrix.txt.gz",
+    "size": 22533604,
+    "sha256": "f3dedc1f85ee60ac5792a692de090f99c18a9e73a900e7270d2263b430ab2d67"
+  },
+  "1786": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE1nnn/GSE1786/matrix/GSE1786_series_matrix.txt.gz",
+    "size": 1110082,
+    "sha256": "1ec16cc64820897e3010b58634829196f1153d8bcc6fad1802775642bf05ba1f"
+  },
+  "25941": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25941/matrix/GSE25941_series_matrix.txt.gz",
+    "size": 7394774,
+    "sha256": "b91d9c467cb86e391e03db158347e2d8a527aea02cb1e7311fff9f4af1d177ec"
+  },
+  "6798": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6798/matrix/GSE6798_series_matrix.txt.gz",
+    "size": 9337858,
+    "sha256": "40161a6ce5c78c1c780961cdb1596d8ab26b3500e2b7c018e5d3072fd600a9d7"
+  },
+  "9103": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE9nnn/GSE9103/matrix/GSE9103_series_matrix.txt.gz",
+    "size": 6373416,
+    "sha256": "d2d980d692a86f30cfdd869621d71d8868fceec6435856725f7a538d51056861"
+  },
+  "55945": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE55nnn/GSE55945/matrix/GSE55945_series_matrix.txt.gz",
+    "size": 5308204,
+    "sha256": "86c03951ef955ed286e3a5398a3fc55836c051a6b8fb79bb5f848252adb77bef"
+  },
+  "32448": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE32nnn/GSE32448/matrix/GSE32448_series_matrix.txt.gz",
+    "size": 15750313,
+    "sha256": "9f8c7294f9e38d80b99ed36c04c074691d0bf826206b9db95ff8a73449c87092"
+  },
+  "13861": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13861/matrix/GSE13861_series_matrix.txt.gz",
+    "size": 14543125,
+    "sha256": "37bb808c5bdf6dbf02d741db60d56bb3779e4ad8aef57c9991873946fdd9205b"
+  },
+  "29272": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29272/matrix/GSE29272_series_matrix.txt.gz",
+    "size": 27663216,
+    "sha256": "8815674b91d2907572f796b4026770c1c8f11cdc8487a1e5243900164832f625"
+  }
+}
