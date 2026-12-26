@@ -62,14 +62,27 @@ def selected(n, source, attr):
     return True
 
 
-def read(n, pl):
+def read(n, pl, initial=False):
     raw, label, names, attrs = cohorts.read(DATA / (n + ".gz"))
     assert label == "GPL" + pl, (n, label, pl)
     keep = [selected(n, k, [r[i] for r in attrs]) for i, k in enumerate(names)]
+    if not initial:
+        if n == "7670":
+            keep = [
+                ok and "mixture" not in name.lower() for ok, name in zip(keep, names)
+            ]
+        if n == "53157":
+            keep = [ok and "pool" not in name.lower() for ok, name in zip(keep, names)]
+        if n == "9103":
+            titles = history.metadata(DATA / (n + ".gz"))[0]["title"]
+            keep = [
+                ok and not any(tag in title for tag in ("(YT2)", "(YS1)", "(OT1)"))
+                for ok, title in zip(keep, titles)
+            ]
     return raw.loc[:, keep].astype(float), list(raw.columns)
 
 
-def screen(t, maps, known, save=True):
+def screen(t, maps, known, save=True, initial=False):
     name, block, a, pa, b, pb = t
     ser, gsm, prof = known
     row = dict(
@@ -85,7 +98,7 @@ def screen(t, maps, known, save=True):
     arrays = []
     for side, n, pl in [("a", a, pa), ("b", b, pb)]:
         assert "GSE" + n not in ser, n
-        raw, ids = read(n, pl)
+        raw, ids = read(n, pl, initial)
         keys = set(map(history.code, ids))
         fp = set(history.raw_profiles(raw.copy()))
         if len(keys) != len(ids) or keys & (gsm | seen):
@@ -110,7 +123,7 @@ def screen(t, maps, known, save=True):
     if save:
         for side, x in zip(["a", "b"], arrays):
             np.savez_compressed(
-                WORK / (name + "_" + side + ".npz"),
+                WORK / (("initial_" if initial else "") + name + "_" + side + ".npz"),
                 genes=np.array(x.index.tolist()),
                 X=x.values,
             )
