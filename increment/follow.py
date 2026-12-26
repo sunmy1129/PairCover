@@ -153,7 +153,7 @@ def tables(jobs):
     }
     for col, tag, keys in [
         ("draw", "directions", ["block", "project", "direction"]),
-        ("direction", "studies", ["block", "project"]),
+        ("direction", "pairs", ["block", "project"]),
         ("project", "blocks", ["block"]),
         ("block", "means", []),
     ]:

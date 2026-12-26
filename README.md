@@ -1,5 +1,13 @@
 # PairCover
 
+## Matched admission under fixed retention · 0.4.0rc8
+
+[Methods and reproduction](increment/README.md) · [First test](increment/results/external_tests.csv) · [Separate follow-up](increment/results/follow_tests.csv) · [List audit](increment/results/slot_means.csv) · [Offline comparison](increment/results/report.html)
+
+In a separate follow-up on 12 GEO pairs, learning the order for incoming pairs improved retrieval by 0.335 hits per 100 over fixed weighting at identical turnover and with exactly the same retained pairs (one-sided P = 0.00244). The next comparison with ridge-ordered entrants missed the 0.025 threshold (P = 0.03027). Shortfall remains descriptive. Other learned methods retrieved more hits. An earlier test on 12 different GEO pairs found no gain from adding 20 gene measurements to the same refitted model (−0.026 hits, P = 0.57715).
+
+Use paircover-recruit to isolate the learned admission decision and paircover-admission for the feature augmentation experiment. Both return the paired reference decision. The two studies have separate public protocols and accession manifests.
+
 ## Budget-matched transferable gene-pair ranking · 0.4.0rc7
 
 [Run and reproduce](budget/README.md) · [Frozen protocol](https://github.com/sunmy1129/PairCover/blob/7b8bb2f/budget/PLAN.md) · [Cohort lock](https://github.com/sunmy1129/PairCover/blob/6233781/budget/results/studies.csv) · [Study differences](budget/results/effects.csv) · [Primary tests](budget/results/tests.csv)
