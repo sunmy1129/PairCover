@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software if you use PairCover in your research."
-title: "PairCover: reliability-aware gene-pair ranking and overlapping gene modules"
+title: "PairCover: budget-matched transferable gene-pair ranking"
 type: software
 version: "0.4.0rc7"
 authors:

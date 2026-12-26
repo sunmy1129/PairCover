@@ -1,5 +1,13 @@
 # PairCover
 
+## Budget-matched transferable gene-pair ranking · 0.4.0rc7
+
+[Run and reproduce](budget/README.md) · [Frozen protocol](https://github.com/sunmy1129/PairCover/blob/7b8bb2f/budget/PLAN.md) · [Cohort lock](https://github.com/sunmy1129/PairCover/blob/6233781/budget/results/studies.csv) · [Study differences](budget/results/effects.csv) · [Primary tests](budget/results/tests.csv)
+
+The command paircover-budget gives two selectors exactly the same number of substitutions from a ridge shortlist. In 14 previously unscored study pairs, the new ranking retrieved 63.357 versus 63.064 hits per 100 nominations. Mean positive shortfall from ridge was 0.421 versus 0.439. Both means favoured the new rule, but neither endpoint met the specified one-sided threshold of 0.025 (P = 0.11041 and 0.43555). The earlier matched 31-study rule had slightly better averages than this new fit.
+
+Incoming pairs contributed +0.371 hits while retained pairs contributed −0.079. The released [exploratory decomposition](budget/results/exploratory_means.csv) separates the two decisions without changing the primary analysis. The repository includes training data in compact feature form, exact tests, the independent matrix replay, vector figures and an offline report. See the release-specific guide for commands.
+
 ## Ranking candidates by recurrence · 0.4.0rc6
 
 [Run and reproduce](multirank/README.md) · [Locked design](https://github.com/sunmy1129/PairCover/blob/06c4066/multirank/PLAN.md) · [Eligible pairs](https://github.com/sunmy1129/PairCover/blob/2f1e3a5/multirank/results/studies.csv) · [Tests](multirank/results/tests.csv)

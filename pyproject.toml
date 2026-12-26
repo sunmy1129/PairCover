@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "paircover"
 version = "0.4.0rc7"
-description = "Ranking transferable co-expression pairs and estimating overlapping modules"
+description = "Budget-matched transferable gene-pair ranking and overlapping gene modules"
 authors = [{name = "Mingyu Sun"}, {name = "Weixiong Zhang"}]
 license = "MIT"
 license-files = ["LICENSE"]
